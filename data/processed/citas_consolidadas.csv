@@ -1,0 +1,1001 @@
+﻿cita_id,paciente_id,medico_id,fecha,hora,estado,tiempo_espera_minutos,nombre_paciente,edad,genero,nombre_medico,especialidad_id,especialidad,mes,dia_semana,grupo_edad
+1,283,13,2026-03-08,16:00,Atendida,55,Maria Hernandez,45,M,Dr. Andres Lopez,3,Cardiologia,3,Sunday,Adulto
+2,369,12,2026-09-03,15:30,Cancelada,0,Jorge Garcia,28,F,Dr. Daniel Ramirez,3,Cardiologia,9,Thursday,Adulto
+3,295,14,2026-02-07,09:30,Atendida,62,Laura Martinez,12,M,Dr. Laura Rodriguez,4,Ginecologia,2,Saturday,Menor de edad
+4,349,8,2026-09-22,12:00,Cancelada,0,Maria Ramirez,17,F,Dr. Santiago Lopez,6,Dermatologia,9,Tuesday,Menor de edad
+5,283,13,2026-11-24,16:00,Cancelada,0,Maria Hernandez,45,M,Dr. Andres Lopez,3,Cardiologia,11,Tuesday,Adulto
+6,222,3,2026-09-15,07:00,Atendida,43,Maria Lopez,34,F,Dr. Andres Rodriguez,6,Dermatologia,9,Tuesday,Adulto
+7,83,3,2026-06-15,10:30,No Asistio,0,Laura Castro,20,M,Dr. Andres Rodriguez,6,Dermatologia,6,Monday,Adulto
+8,459,9,2026-05-26,08:30,Atendida,75,Laura Rodriguez,75,M,Dr. Santiago Torres,2,Pediatria,5,Tuesday,Adulto mayor
+9,65,5,2026-11-17,11:00,Atendida,26,Laura Ramirez,8,F,Dr. Daniel Gomez,1,Medicina General,11,Tuesday,Menor de edad
+10,483,10,2026-10-25,09:00,Atendida,97,Camilo Ramirez,47,M,Dr. Valentina Morales,3,Cardiologia,10,Sunday,Adulto
+11,310,15,2026-06-22,16:00,Cancelada,0,Juan Gomez,39,M,Dr. Laura Ramirez,3,Cardiologia,6,Monday,Adulto
+12,42,1,2026-01-24,17:30,Atendida,103,Juan Morales,71,F,Dr. Laura Gomez,6,Dermatologia,1,Saturday,Adulto mayor
+13,214,10,2026-11-13,17:00,Atendida,85,Paula Garcia,76,M,Dr. Valentina Morales,3,Cardiologia,11,Friday,Adulto mayor
+14,149,9,2026-11-25,11:30,Atendida,108,Juan Ramirez,39,M,Dr. Santiago Torres,2,Pediatria,11,Wednesday,Adulto
+15,208,11,2026-06-02,14:00,Atendida,25,Maria Rodriguez,52,M,Dr. Carlos Martinez,6,Dermatologia,6,Tuesday,Adulto
+16,213,8,2026-09-05,14:00,Atendida,23,Camilo Castro,49,M,Dr. Santiago Lopez,6,Dermatologia,9,Saturday,Adulto
+17,442,6,2026-06-13,12:30,Atendida,52,Valentina Ramirez,19,F,Dr. Laura Lopez,2,Pediatria,6,Saturday,Adulto
+18,288,9,2026-02-24,12:00,Atendida,39,Laura Garcia,3,M,Dr. Santiago Torres,2,Pediatria,2,Tuesday,Menor de edad
+19,127,8,2026-03-14,08:00,Atendida,54,Juan Lopez,61,F,Dr. Santiago Lopez,6,Dermatologia,3,Saturday,Adulto mayor
+20,316,14,2026-08-03,10:00,Cancelada,0,Ana Hernandez,57,F,Dr. Laura Rodriguez,4,Ginecologia,8,Monday,Adulto
+21,296,15,2026-06-10,10:00,Atendida,70,Sofia Torres,23,F,Dr. Laura Ramirez,3,Cardiologia,6,Wednesday,Adulto
+22,256,8,2026-06-07,14:00,Atendida,55,Sofia Castro,35,F,Dr. Santiago Lopez,6,Dermatologia,6,Sunday,Adulto
+23,235,9,2026-05-04,10:30,Atendida,41,Andres Hernandez,12,M,Dr. Santiago Torres,2,Pediatria,5,Monday,Menor de edad
+24,306,8,2026-12-01,17:30,Atendida,6,Paula Gomez,80,M,Dr. Santiago Lopez,6,Dermatologia,12,Tuesday,Adulto mayor
+25,56,14,2026-08-09,09:30,Atendida,102,Camilo Castro,13,F,Dr. Laura Rodriguez,4,Ginecologia,8,Sunday,Menor de edad
+26,188,7,2026-01-24,13:00,Atendida,29,Laura Torres,63,F,Dr. Santiago Morales,1,Medicina General,1,Saturday,Adulto mayor
+27,284,6,2026-05-28,08:30,Atendida,102,Andres Torres,89,M,Dr. Laura Lopez,2,Pediatria,5,Thursday,Adulto mayor
+28,144,9,2026-11-16,17:00,Atendida,17,Laura Lopez,9,M,Dr. Santiago Torres,2,Pediatria,11,Monday,Menor de edad
+29,192,7,2026-06-23,15:30,Cancelada,0,Luis Morales,48,M,Dr. Santiago Morales,1,Medicina General,6,Tuesday,Adulto
+30,309,4,2026-09-18,13:00,Atendida,22,Andres Torres,15,F,Dr. Santiago Rodriguez,5,Ortopedia,9,Friday,Menor de edad
+31,171,12,2026-08-31,15:30,Atendida,119,Maria Garcia,88,F,Dr. Daniel Ramirez,3,Cardiologia,8,Monday,Adulto mayor
+32,72,9,2026-06-17,16:30,Atendida,83,Luis Lopez,86,M,Dr. Santiago Torres,2,Pediatria,6,Wednesday,Adulto mayor
+33,432,12,2026-06-03,16:30,Atendida,70,Pedro Lopez,78,F,Dr. Daniel Ramirez,3,Cardiologia,6,Wednesday,Adulto mayor
+34,251,9,2026-12-29,16:30,Atendida,7,Maria Martinez,64,M,Dr. Santiago Torres,2,Pediatria,12,Tuesday,Adulto mayor
+35,170,6,2026-12-11,08:30,Atendida,106,Jorge Lopez,10,F,Dr. Laura Lopez,2,Pediatria,12,Friday,Menor de edad
+36,372,15,2026-12-19,17:00,Atendida,38,Juan Lopez,51,F,Dr. Laura Ramirez,3,Cardiologia,12,Saturday,Adulto
+37,401,11,2026-10-24,16:00,Atendida,79,Paula Morales,71,F,Dr. Carlos Martinez,6,Dermatologia,10,Saturday,Adulto mayor
+38,88,8,2026-09-26,17:30,Atendida,92,Sofia Martinez,82,M,Dr. Santiago Lopez,6,Dermatologia,9,Saturday,Adulto mayor
+39,17,4,2026-10-21,08:00,Atendida,45,Pedro Garcia,18,F,Dr. Santiago Rodriguez,5,Ortopedia,10,Wednesday,Adulto
+40,78,7,2026-07-31,10:30,Atendida,83,Pedro Ramirez,9,F,Dr. Santiago Morales,1,Medicina General,7,Friday,Menor de edad
+41,242,15,2026-02-01,09:00,Atendida,89,Andres Castro,60,M,Dr. Laura Ramirez,3,Cardiologia,2,Sunday,Adulto mayor
+42,270,8,2026-07-12,12:00,Atendida,73,Sofia Hernandez,70,F,Dr. Santiago Lopez,6,Dermatologia,7,Sunday,Adulto mayor
+43,280,6,2026-07-01,17:30,Atendida,29,Ana Hernandez,82,M,Dr. Laura Lopez,2,Pediatria,7,Wednesday,Adulto mayor
+44,143,4,2026-10-13,11:00,No Asistio,0,Ana Torres,89,F,Dr. Santiago Rodriguez,5,Ortopedia,10,Tuesday,Adulto mayor
+45,395,5,2026-05-28,10:30,Atendida,49,Maria Hernandez,57,M,Dr. Daniel Gomez,1,Medicina General,5,Thursday,Adulto
+46,479,9,2026-05-21,11:00,Atendida,74,Diana Torres,36,F,Dr. Santiago Torres,2,Pediatria,5,Thursday,Adulto
+47,459,7,2026-07-22,12:00,Atendida,41,Laura Rodriguez,75,M,Dr. Santiago Morales,1,Medicina General,7,Wednesday,Adulto mayor
+48,41,12,2026-06-27,14:30,Atendida,32,Ana Lopez,9,M,Dr. Daniel Ramirez,3,Cardiologia,6,Saturday,Menor de edad
+49,424,4,2026-10-03,11:30,Atendida,83,Diana Torres,20,F,Dr. Santiago Rodriguez,5,Ortopedia,10,Saturday,Adulto
+50,301,12,2026-05-03,10:00,Atendida,72,Valentina Torres,72,M,Dr. Daniel Ramirez,3,Cardiologia,5,Sunday,Adulto mayor
+51,327,4,2026-04-30,07:00,Atendida,96,Camilo Martinez,15,F,Dr. Santiago Rodriguez,5,Ortopedia,4,Thursday,Menor de edad
+52,52,8,2026-12-15,09:00,No Asistio,0,Juan Torres,44,F,Dr. Santiago Lopez,6,Dermatologia,12,Tuesday,Adulto
+53,81,15,2026-07-28,17:30,Atendida,30,Andres Castro,39,F,Dr. Laura Ramirez,3,Cardiologia,7,Tuesday,Adulto
+54,494,13,2026-05-28,12:30,Atendida,103,Laura Hernandez,12,M,Dr. Andres Lopez,3,Cardiologia,5,Thursday,Menor de edad
+55,334,2,2026-10-21,10:00,No Asistio,0,Laura Castro,39,M,Dr. Felipe Lopez,2,Pediatria,10,Wednesday,Adulto
+56,214,3,2026-04-01,07:30,Cancelada,0,Paula Garcia,76,M,Dr. Andres Rodriguez,6,Dermatologia,4,Wednesday,Adulto mayor
+57,480,3,2026-05-29,07:00,Atendida,82,Maria Torres,47,F,Dr. Andres Rodriguez,6,Dermatologia,5,Friday,Adulto
+58,476,2,2026-06-21,11:30,No Asistio,0,Andres Garcia,40,M,Dr. Felipe Lopez,2,Pediatria,6,Sunday,Adulto
+59,269,9,2026-09-10,09:30,Atendida,108,Andres Rodriguez,43,M,Dr. Santiago Torres,2,Pediatria,9,Thursday,Adulto
+60,170,2,2026-03-25,14:30,Atendida,6,Jorge Lopez,10,F,Dr. Felipe Lopez,2,Pediatria,3,Wednesday,Menor de edad
+61,173,12,2026-06-01,16:00,Atendida,114,Miguel Torres,85,M,Dr. Daniel Ramirez,3,Cardiologia,6,Monday,Adulto mayor
+62,460,11,2026-07-27,13:30,Atendida,90,Pedro Gomez,46,M,Dr. Carlos Martinez,6,Dermatologia,7,Monday,Adulto
+63,95,2,2026-03-13,14:30,No Asistio,0,Andres Lopez,86,F,Dr. Felipe Lopez,2,Pediatria,3,Friday,Adulto mayor
+64,134,1,2026-07-16,10:30,Cancelada,0,Pedro Hernandez,86,M,Dr. Laura Gomez,6,Dermatologia,7,Thursday,Adulto mayor
+65,155,6,2026-10-26,16:00,Atendida,51,Jorge Morales,73,F,Dr. Laura Lopez,2,Pediatria,10,Monday,Adulto mayor
+66,121,12,2026-02-01,17:00,Atendida,25,Luis Lopez,56,M,Dr. Daniel Ramirez,3,Cardiologia,2,Sunday,Adulto
+67,352,7,2026-09-15,11:00,Atendida,42,Valentina Torres,7,M,Dr. Santiago Morales,1,Medicina General,9,Tuesday,Menor de edad
+68,315,6,2026-04-24,10:00,Atendida,63,Luis Gomez,89,M,Dr. Laura Lopez,2,Pediatria,4,Friday,Adulto mayor
+69,311,12,2026-07-11,13:30,Cancelada,0,Maria Rodriguez,31,F,Dr. Daniel Ramirez,3,Cardiologia,7,Saturday,Adulto
+70,341,13,2026-04-22,10:00,Atendida,72,Paula Castro,78,M,Dr. Andres Lopez,3,Cardiologia,4,Wednesday,Adulto mayor
+71,186,12,2026-02-09,16:00,Atendida,75,Diana Garcia,72,F,Dr. Daniel Ramirez,3,Cardiologia,2,Monday,Adulto mayor
+72,259,15,2026-04-14,16:00,Atendida,114,Sofia Ramirez,71,M,Dr. Laura Ramirez,3,Cardiologia,4,Tuesday,Adulto mayor
+73,227,9,2026-03-01,17:00,Atendida,67,Maria Hernandez,89,M,Dr. Santiago Torres,2,Pediatria,3,Sunday,Adulto mayor
+74,461,2,2026-09-19,14:00,Atendida,70,Valentina Martinez,88,M,Dr. Felipe Lopez,2,Pediatria,9,Saturday,Adulto mayor
+75,234,7,2026-10-16,07:30,Atendida,44,Luis Martinez,75,M,Dr. Santiago Morales,1,Medicina General,10,Friday,Adulto mayor
+76,12,12,2026-07-22,11:00,Atendida,79,Andres Castro,29,M,Dr. Daniel Ramirez,3,Cardiologia,7,Wednesday,Adulto
+77,24,2,2026-08-05,12:00,Atendida,12,Diana Hernandez,68,M,Dr. Felipe Lopez,2,Pediatria,8,Wednesday,Adulto mayor
+78,458,15,2026-02-05,14:00,Atendida,28,Camilo Rodriguez,45,F,Dr. Laura Ramirez,3,Cardiologia,2,Thursday,Adulto
+79,70,13,2026-11-25,17:30,Atendida,119,Diana Morales,6,F,Dr. Andres Lopez,3,Cardiologia,11,Wednesday,Menor de edad
+80,230,7,2026-07-13,13:00,Atendida,89,Jorge Ramirez,78,M,Dr. Santiago Morales,1,Medicina General,7,Monday,Adulto mayor
+81,277,14,2026-03-10,17:30,Atendida,73,Miguel Torres,73,F,Dr. Laura Rodriguez,4,Ginecologia,3,Tuesday,Adulto mayor
+82,271,7,2026-03-07,10:00,Cancelada,0,Diana Rodriguez,31,M,Dr. Santiago Morales,1,Medicina General,3,Saturday,Adulto
+83,238,5,2026-12-11,15:30,Atendida,110,Jorge Hernandez,37,M,Dr. Daniel Gomez,1,Medicina General,12,Friday,Adulto
+84,127,4,2026-08-24,12:00,Atendida,117,Juan Lopez,61,F,Dr. Santiago Rodriguez,5,Ortopedia,8,Monday,Adulto mayor
+85,392,12,2026-02-27,07:30,Atendida,118,Pedro Hernandez,60,M,Dr. Daniel Ramirez,3,Cardiologia,2,Friday,Adulto mayor
+86,9,15,2026-05-04,10:00,Atendida,9,Andres Garcia,90,F,Dr. Laura Ramirez,3,Cardiologia,5,Monday,Adulto mayor
+87,307,8,2026-12-11,07:00,Atendida,56,Diana Lopez,83,F,Dr. Santiago Lopez,6,Dermatologia,12,Friday,Adulto mayor
+88,120,8,2026-10-04,10:00,Atendida,42,Jorge Castro,1,M,Dr. Santiago Lopez,6,Dermatologia,10,Sunday,Menor de edad
+89,418,4,2026-10-22,12:30,Atendida,117,Andres Torres,66,M,Dr. Santiago Rodriguez,5,Ortopedia,10,Thursday,Adulto mayor
+90,339,3,2026-09-24,10:30,Atendida,12,Pedro Garcia,80,M,Dr. Andres Rodriguez,6,Dermatologia,9,Thursday,Adulto mayor
+91,486,9,2026-10-30,09:30,Atendida,11,Paula Rodriguez,74,F,Dr. Santiago Torres,2,Pediatria,10,Friday,Adulto mayor
+92,483,6,2026-11-26,17:30,Cancelada,0,Camilo Ramirez,47,M,Dr. Laura Lopez,2,Pediatria,11,Thursday,Adulto
+93,357,6,2026-08-02,13:00,Atendida,28,Camilo Garcia,74,F,Dr. Laura Lopez,2,Pediatria,8,Sunday,Adulto mayor
+94,276,13,2026-08-31,10:00,Atendida,95,Sofia Torres,19,F,Dr. Andres Lopez,3,Cardiologia,8,Monday,Adulto
+95,413,3,2026-08-26,07:30,No Asistio,0,Sofia Rodriguez,75,F,Dr. Andres Rodriguez,6,Dermatologia,8,Wednesday,Adulto mayor
+96,272,9,2026-03-10,13:00,Atendida,47,Ana Rodriguez,56,F,Dr. Santiago Torres,2,Pediatria,3,Tuesday,Adulto
+97,41,11,2026-08-19,12:00,Atendida,111,Ana Lopez,9,M,Dr. Carlos Martinez,6,Dermatologia,8,Wednesday,Menor de edad
+98,27,4,2026-05-18,13:00,Cancelada,0,Maria Garcia,56,F,Dr. Santiago Rodriguez,5,Ortopedia,5,Monday,Adulto
+99,412,4,2026-10-28,17:00,Atendida,116,Luis Garcia,85,F,Dr. Santiago Rodriguez,5,Ortopedia,10,Wednesday,Adulto mayor
+100,171,15,2026-06-05,07:00,No Asistio,0,Maria Garcia,88,F,Dr. Laura Ramirez,3,Cardiologia,6,Friday,Adulto mayor
+101,61,12,2026-09-03,10:00,Atendida,35,Jorge Garcia,59,M,Dr. Daniel Ramirez,3,Cardiologia,9,Thursday,Adulto
+102,165,9,2026-05-25,13:30,Atendida,50,Ana Martinez,61,F,Dr. Santiago Torres,2,Pediatria,5,Monday,Adulto mayor
+103,134,5,2026-07-04,15:30,Atendida,107,Pedro Hernandez,86,M,Dr. Daniel Gomez,1,Medicina General,7,Saturday,Adulto mayor
+104,241,12,2026-06-13,10:30,Atendida,10,Maria Torres,66,F,Dr. Daniel Ramirez,3,Cardiologia,6,Saturday,Adulto mayor
+105,443,10,2026-04-24,09:00,Atendida,79,Juan Garcia,61,F,Dr. Valentina Morales,3,Cardiologia,4,Friday,Adulto mayor
+106,369,10,2026-08-02,11:00,Atendida,34,Jorge Garcia,28,F,Dr. Valentina Morales,3,Cardiologia,8,Sunday,Adulto
+107,292,7,2026-05-06,14:30,Atendida,110,Diana Garcia,87,F,Dr. Santiago Morales,1,Medicina General,5,Wednesday,Adulto mayor
+108,495,8,2026-11-25,14:30,Atendida,106,Andres Ramirez,9,M,Dr. Santiago Lopez,6,Dermatologia,11,Wednesday,Menor de edad
+109,87,6,2026-03-13,15:30,Atendida,118,Valentina Garcia,6,F,Dr. Laura Lopez,2,Pediatria,3,Friday,Menor de edad
+110,329,9,2026-01-31,15:00,Cancelada,0,Diana Ramirez,3,F,Dr. Santiago Torres,2,Pediatria,1,Saturday,Menor de edad
+111,484,2,2026-12-09,07:00,Atendida,112,Diana Gomez,78,F,Dr. Felipe Lopez,2,Pediatria,12,Wednesday,Adulto mayor
+112,119,11,2026-02-04,09:00,Atendida,63,Andres Martinez,79,M,Dr. Carlos Martinez,6,Dermatologia,2,Wednesday,Adulto mayor
+113,31,6,2026-11-13,17:30,Atendida,7,Pedro Ramirez,21,F,Dr. Laura Lopez,2,Pediatria,11,Friday,Adulto
+114,273,1,2026-10-10,13:00,Atendida,97,Camilo Rodriguez,57,F,Dr. Laura Gomez,6,Dermatologia,10,Saturday,Adulto
+115,275,5,2026-05-27,07:30,Cancelada,0,Sofia Gomez,38,M,Dr. Daniel Gomez,1,Medicina General,5,Wednesday,Adulto
+116,92,15,2026-02-24,08:00,Atendida,84,Valentina Ramirez,75,F,Dr. Laura Ramirez,3,Cardiologia,2,Tuesday,Adulto mayor
+117,130,9,2026-07-01,11:30,Atendida,56,Ana Martinez,84,F,Dr. Santiago Torres,2,Pediatria,7,Wednesday,Adulto mayor
+118,290,8,2026-05-05,10:30,Atendida,113,Diana Hernandez,37,F,Dr. Santiago Lopez,6,Dermatologia,5,Tuesday,Adulto
+119,335,2,2026-11-29,07:00,Atendida,53,Andres Gomez,8,M,Dr. Felipe Lopez,2,Pediatria,11,Sunday,Menor de edad
+120,244,9,2026-01-29,17:00,Atendida,15,Diana Hernandez,81,M,Dr. Santiago Torres,2,Pediatria,1,Thursday,Adulto mayor
+121,433,8,2026-08-11,17:30,Atendida,114,Valentina Garcia,7,M,Dr. Santiago Lopez,6,Dermatologia,8,Tuesday,Menor de edad
+122,459,2,2026-09-28,07:00,Atendida,116,Laura Rodriguez,75,M,Dr. Felipe Lopez,2,Pediatria,9,Monday,Adulto mayor
+123,455,12,2026-10-18,14:30,Atendida,14,Miguel Ramirez,9,F,Dr. Daniel Ramirez,3,Cardiologia,10,Sunday,Menor de edad
+124,474,11,2026-05-24,15:00,Atendida,113,Diana Martinez,70,M,Dr. Carlos Martinez,6,Dermatologia,5,Sunday,Adulto mayor
+125,9,6,2026-04-17,16:00,Cancelada,0,Andres Garcia,90,F,Dr. Laura Lopez,2,Pediatria,4,Friday,Adulto mayor
+126,421,12,2026-07-23,08:30,Atendida,35,Ana Martinez,20,F,Dr. Daniel Ramirez,3,Cardiologia,7,Thursday,Adulto
+127,428,10,2026-07-19,17:30,Atendida,99,Ana Castro,31,M,Dr. Valentina Morales,3,Cardiologia,7,Sunday,Adulto
+128,405,3,2026-12-19,08:30,Atendida,60,Laura Rodriguez,65,F,Dr. Andres Rodriguez,6,Dermatologia,12,Saturday,Adulto mayor
+129,430,4,2026-02-08,12:30,No Asistio,0,Andres Morales,57,M,Dr. Santiago Rodriguez,5,Ortopedia,2,Sunday,Adulto
+130,16,6,2026-11-21,11:30,Atendida,50,Ana Hernandez,51,M,Dr. Laura Lopez,2,Pediatria,11,Saturday,Adulto
+131,482,9,2026-07-12,13:00,Atendida,89,Juan Martinez,9,F,Dr. Santiago Torres,2,Pediatria,7,Sunday,Menor de edad
+132,44,7,2026-11-13,11:00,Atendida,15,Laura Gomez,30,F,Dr. Santiago Morales,1,Medicina General,11,Friday,Adulto
+133,79,5,2026-07-14,17:00,Atendida,45,Sofia Garcia,21,M,Dr. Daniel Gomez,1,Medicina General,7,Tuesday,Adulto
+134,55,6,2026-02-16,07:30,Atendida,102,Paula Lopez,10,M,Dr. Laura Lopez,2,Pediatria,2,Monday,Menor de edad
+135,53,5,2026-03-09,08:00,Atendida,76,Ana Lopez,25,M,Dr. Daniel Gomez,1,Medicina General,3,Monday,Adulto
+136,263,9,2026-07-28,08:00,Atendida,75,Jorge Martinez,64,F,Dr. Santiago Torres,2,Pediatria,7,Tuesday,Adulto mayor
+137,306,2,2026-11-03,12:30,Atendida,57,Paula Gomez,80,M,Dr. Felipe Lopez,2,Pediatria,11,Tuesday,Adulto mayor
+138,399,7,2026-02-13,15:00,Atendida,26,Sofia Garcia,10,F,Dr. Santiago Morales,1,Medicina General,2,Friday,Menor de edad
+139,195,11,2026-03-28,09:30,Atendida,68,Laura Hernandez,35,M,Dr. Carlos Martinez,6,Dermatologia,3,Saturday,Adulto
+140,33,3,2026-03-27,13:30,Atendida,66,Maria Ramirez,40,F,Dr. Andres Rodriguez,6,Dermatologia,3,Friday,Adulto
+141,40,13,2026-07-04,11:00,Atendida,68,Paula Castro,58,F,Dr. Andres Lopez,3,Cardiologia,7,Saturday,Adulto
+142,316,10,2026-04-11,14:00,Atendida,5,Ana Hernandez,57,F,Dr. Valentina Morales,3,Cardiologia,4,Saturday,Adulto
+143,171,7,2026-11-14,13:30,Atendida,60,Maria Garcia,88,F,Dr. Santiago Morales,1,Medicina General,11,Saturday,Adulto mayor
+144,422,14,2026-11-30,16:00,Atendida,82,Luis Rodriguez,65,F,Dr. Laura Rodriguez,4,Ginecologia,11,Monday,Adulto mayor
+145,103,12,2026-09-03,12:00,No Asistio,0,Valentina Lopez,29,F,Dr. Daniel Ramirez,3,Cardiologia,9,Thursday,Adulto
+146,150,6,2026-12-22,17:30,No Asistio,0,Valentina Torres,69,F,Dr. Laura Lopez,2,Pediatria,12,Tuesday,Adulto mayor
+147,125,13,2026-06-16,13:30,Cancelada,0,Maria Lopez,87,M,Dr. Andres Lopez,3,Cardiologia,6,Tuesday,Adulto mayor
+148,187,7,2026-02-28,16:00,Atendida,74,Miguel Lopez,11,F,Dr. Santiago Morales,1,Medicina General,2,Saturday,Menor de edad
+149,350,3,2026-10-09,07:30,No Asistio,0,Diana Castro,72,M,Dr. Andres Rodriguez,6,Dermatologia,10,Friday,Adulto mayor
+150,225,4,2026-05-30,08:30,Atendida,22,Maria Gomez,22,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Saturday,Adulto
+151,156,11,2026-05-04,11:00,Atendida,106,Maria Torres,18,M,Dr. Carlos Martinez,6,Dermatologia,5,Monday,Adulto
+152,38,7,2026-08-18,16:30,Atendida,73,Ana Castro,89,F,Dr. Santiago Morales,1,Medicina General,8,Tuesday,Adulto mayor
+153,473,9,2026-12-21,13:00,Cancelada,0,Laura Torres,11,M,Dr. Santiago Torres,2,Pediatria,12,Monday,Menor de edad
+154,360,6,2026-10-02,16:00,Atendida,36,Luis Garcia,44,M,Dr. Laura Lopez,2,Pediatria,10,Friday,Adulto
+155,341,11,2026-07-01,09:00,Atendida,87,Paula Castro,78,M,Dr. Carlos Martinez,6,Dermatologia,7,Wednesday,Adulto mayor
+156,332,11,2026-07-24,12:30,Atendida,17,Paula Ramirez,66,F,Dr. Carlos Martinez,6,Dermatologia,7,Friday,Adulto mayor
+157,114,5,2026-09-19,15:00,Atendida,55,Diana Ramirez,85,F,Dr. Daniel Gomez,1,Medicina General,9,Saturday,Adulto mayor
+158,396,8,2026-12-14,16:00,Atendida,8,Camilo Garcia,76,F,Dr. Santiago Lopez,6,Dermatologia,12,Monday,Adulto mayor
+159,54,8,2026-06-01,13:00,Atendida,98,Pedro Torres,24,M,Dr. Santiago Lopez,6,Dermatologia,6,Monday,Adulto
+160,179,3,2026-06-09,12:30,Cancelada,0,Diana Castro,62,M,Dr. Andres Rodriguez,6,Dermatologia,6,Tuesday,Adulto mayor
+161,248,9,2026-06-28,14:00,Atendida,94,Andres Morales,31,F,Dr. Santiago Torres,2,Pediatria,6,Sunday,Adulto
+162,164,8,2026-02-04,11:00,Cancelada,0,Valentina Gomez,80,F,Dr. Santiago Lopez,6,Dermatologia,2,Wednesday,Adulto mayor
+163,12,2,2026-06-25,17:00,Atendida,26,Andres Castro,29,M,Dr. Felipe Lopez,2,Pediatria,6,Thursday,Adulto
+164,380,15,2026-05-05,15:00,Atendida,47,Diana Torres,74,M,Dr. Laura Ramirez,3,Cardiologia,5,Tuesday,Adulto mayor
+165,219,9,2026-08-25,10:30,Atendida,28,Juan Torres,58,M,Dr. Santiago Torres,2,Pediatria,8,Tuesday,Adulto
+166,337,11,2026-08-10,13:00,Atendida,118,Paula Hernandez,10,F,Dr. Carlos Martinez,6,Dermatologia,8,Monday,Menor de edad
+167,231,4,2026-10-31,13:30,Atendida,32,Juan Rodriguez,30,F,Dr. Santiago Rodriguez,5,Ortopedia,10,Saturday,Adulto
+168,143,4,2026-12-27,08:00,Cancelada,0,Ana Torres,89,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Sunday,Adulto mayor
+169,96,9,2026-07-07,12:00,Atendida,38,Sofia Castro,53,F,Dr. Santiago Torres,2,Pediatria,7,Tuesday,Adulto
+170,442,11,2026-09-08,15:30,Atendida,83,Valentina Ramirez,19,F,Dr. Carlos Martinez,6,Dermatologia,9,Tuesday,Adulto
+171,301,7,2026-02-28,12:30,Cancelada,0,Valentina Torres,72,M,Dr. Santiago Morales,1,Medicina General,2,Saturday,Adulto mayor
+172,89,10,2026-12-11,11:00,Atendida,45,Pedro Hernandez,71,M,Dr. Valentina Morales,3,Cardiologia,12,Friday,Adulto mayor
+173,123,2,2026-06-06,08:00,Atendida,23,Miguel Hernandez,22,F,Dr. Felipe Lopez,2,Pediatria,6,Saturday,Adulto
+174,199,9,2026-08-03,16:00,Atendida,59,Laura Morales,68,M,Dr. Santiago Torres,2,Pediatria,8,Monday,Adulto mayor
+175,250,3,2026-11-22,15:00,Atendida,67,Maria Lopez,15,M,Dr. Andres Rodriguez,6,Dermatologia,11,Sunday,Menor de edad
+176,72,5,2026-04-06,12:30,Atendida,115,Luis Lopez,86,M,Dr. Daniel Gomez,1,Medicina General,4,Monday,Adulto mayor
+177,488,6,2026-01-05,14:00,Atendida,54,Andres Garcia,32,F,Dr. Laura Lopez,2,Pediatria,1,Monday,Adulto
+178,259,9,2026-12-01,14:30,Atendida,58,Sofia Ramirez,71,M,Dr. Santiago Torres,2,Pediatria,12,Tuesday,Adulto mayor
+179,431,12,2026-08-16,14:00,Atendida,8,Camilo Garcia,49,M,Dr. Daniel Ramirez,3,Cardiologia,8,Sunday,Adulto
+180,390,13,2026-04-23,11:00,Atendida,73,Pedro Garcia,26,F,Dr. Andres Lopez,3,Cardiologia,4,Thursday,Adulto
+181,87,5,2026-08-23,16:30,Atendida,19,Valentina Garcia,6,F,Dr. Daniel Gomez,1,Medicina General,8,Sunday,Menor de edad
+182,59,10,2026-05-18,15:30,Atendida,101,Paula Hernandez,28,M,Dr. Valentina Morales,3,Cardiologia,5,Monday,Adulto
+183,390,1,2026-08-14,15:00,No Asistio,0,Pedro Garcia,26,F,Dr. Laura Gomez,6,Dermatologia,8,Friday,Adulto
+184,377,2,2026-12-01,10:30,Cancelada,0,Jorge Castro,30,M,Dr. Felipe Lopez,2,Pediatria,12,Tuesday,Adulto
+185,231,1,2026-05-15,12:00,Atendida,20,Juan Rodriguez,30,F,Dr. Laura Gomez,6,Dermatologia,5,Friday,Adulto
+186,416,13,2026-05-02,10:30,Cancelada,0,Miguel Torres,83,M,Dr. Andres Lopez,3,Cardiologia,5,Saturday,Adulto mayor
+187,324,10,2026-08-08,09:00,Cancelada,0,Valentina Lopez,43,F,Dr. Valentina Morales,3,Cardiologia,8,Saturday,Adulto
+188,106,14,2026-01-31,16:30,Atendida,81,Andres Castro,52,M,Dr. Laura Rodriguez,4,Ginecologia,1,Saturday,Adulto
+189,87,9,2026-06-15,11:30,Atendida,114,Valentina Garcia,6,F,Dr. Santiago Torres,2,Pediatria,6,Monday,Menor de edad
+190,461,9,2026-12-14,08:00,No Asistio,0,Valentina Martinez,88,M,Dr. Santiago Torres,2,Pediatria,12,Monday,Adulto mayor
+191,211,13,2026-01-31,11:00,Atendida,21,Maria Lopez,16,M,Dr. Andres Lopez,3,Cardiologia,1,Saturday,Menor de edad
+192,75,4,2026-12-31,12:00,Cancelada,0,Camilo Rodriguez,2,M,Dr. Santiago Rodriguez,5,Ortopedia,12,Thursday,Menor de edad
+193,202,11,2026-09-08,09:30,Atendida,53,Laura Castro,17,M,Dr. Carlos Martinez,6,Dermatologia,9,Tuesday,Menor de edad
+194,39,8,2026-11-21,08:30,Atendida,40,Laura Garcia,52,M,Dr. Santiago Lopez,6,Dermatologia,11,Saturday,Adulto
+195,480,12,2026-07-08,14:30,Atendida,5,Maria Torres,47,F,Dr. Daniel Ramirez,3,Cardiologia,7,Wednesday,Adulto
+196,397,14,2026-02-17,14:30,Cancelada,0,Sofia Castro,10,M,Dr. Laura Rodriguez,4,Ginecologia,2,Tuesday,Menor de edad
+197,274,13,2026-07-23,10:30,Cancelada,0,Laura Garcia,4,F,Dr. Andres Lopez,3,Cardiologia,7,Thursday,Menor de edad
+198,138,8,2026-06-15,11:30,Atendida,21,Camilo Lopez,82,M,Dr. Santiago Lopez,6,Dermatologia,6,Monday,Adulto mayor
+199,437,10,2026-09-06,12:00,Atendida,85,Miguel Martinez,56,F,Dr. Valentina Morales,3,Cardiologia,9,Sunday,Adulto
+200,429,13,2026-08-24,07:00,No Asistio,0,Camilo Hernandez,25,M,Dr. Andres Lopez,3,Cardiologia,8,Monday,Adulto
+201,226,3,2026-08-22,07:30,Atendida,93,Diana Morales,37,M,Dr. Andres Rodriguez,6,Dermatologia,8,Saturday,Adulto
+202,68,15,2026-11-29,11:00,Cancelada,0,Maria Morales,9,F,Dr. Laura Ramirez,3,Cardiologia,11,Sunday,Menor de edad
+203,141,15,2026-02-17,17:30,Atendida,52,Ana Garcia,43,M,Dr. Laura Ramirez,3,Cardiologia,2,Tuesday,Adulto
+204,463,11,2026-11-29,09:00,Atendida,44,Camilo Martinez,9,M,Dr. Carlos Martinez,6,Dermatologia,11,Sunday,Menor de edad
+205,359,12,2026-04-30,13:00,Atendida,5,Diana Garcia,4,F,Dr. Daniel Ramirez,3,Cardiologia,4,Thursday,Menor de edad
+206,245,4,2026-02-09,09:00,Atendida,61,Camilo Gomez,27,M,Dr. Santiago Rodriguez,5,Ortopedia,2,Monday,Adulto
+207,5,1,2026-12-23,12:00,No Asistio,0,Andres Lopez,38,F,Dr. Laura Gomez,6,Dermatologia,12,Wednesday,Adulto
+208,356,7,2026-03-09,14:00,Atendida,16,Sofia Castro,48,F,Dr. Santiago Morales,1,Medicina General,3,Monday,Adulto
+209,413,12,2026-02-22,08:30,Atendida,43,Sofia Rodriguez,75,F,Dr. Daniel Ramirez,3,Cardiologia,2,Sunday,Adulto mayor
+210,196,3,2026-03-10,17:00,Atendida,77,Luis Lopez,16,F,Dr. Andres Rodriguez,6,Dermatologia,3,Tuesday,Menor de edad
+211,313,1,2026-11-29,09:30,Atendida,32,Diana Martinez,54,F,Dr. Laura Gomez,6,Dermatologia,11,Sunday,Adulto
+212,384,11,2026-03-19,13:30,Cancelada,0,Maria Torres,14,F,Dr. Carlos Martinez,6,Dermatologia,3,Thursday,Menor de edad
+213,460,2,2026-02-21,09:00,Atendida,54,Pedro Gomez,46,M,Dr. Felipe Lopez,2,Pediatria,2,Saturday,Adulto
+214,494,6,2026-08-08,12:00,Atendida,87,Laura Hernandez,12,M,Dr. Laura Lopez,2,Pediatria,8,Saturday,Menor de edad
+215,128,2,2026-10-11,16:30,Cancelada,0,Paula Torres,81,F,Dr. Felipe Lopez,2,Pediatria,10,Sunday,Adulto mayor
+216,14,12,2026-12-04,11:00,Atendida,70,Camilo Ramirez,52,M,Dr. Daniel Ramirez,3,Cardiologia,12,Friday,Adulto
+217,383,4,2026-07-20,11:00,Cancelada,0,Camilo Morales,59,M,Dr. Santiago Rodriguez,5,Ortopedia,7,Monday,Adulto
+218,489,13,2026-05-03,14:30,Atendida,68,Juan Martinez,64,M,Dr. Andres Lopez,3,Cardiologia,5,Sunday,Adulto mayor
+219,305,11,2026-02-06,15:00,No Asistio,0,Valentina Ramirez,14,F,Dr. Carlos Martinez,6,Dermatologia,2,Friday,Menor de edad
+220,163,15,2026-03-09,13:30,Atendida,92,Camilo Gomez,32,F,Dr. Laura Ramirez,3,Cardiologia,3,Monday,Adulto
+221,391,3,2026-08-30,08:00,Atendida,6,Diana Martinez,84,F,Dr. Andres Rodriguez,6,Dermatologia,8,Sunday,Adulto mayor
+222,111,5,2026-01-21,07:30,Atendida,85,Jorge Morales,25,M,Dr. Daniel Gomez,1,Medicina General,1,Wednesday,Adulto
+223,257,12,2026-08-01,13:30,Atendida,73,Luis Garcia,76,M,Dr. Daniel Ramirez,3,Cardiologia,8,Saturday,Adulto mayor
+224,316,9,2026-03-20,11:00,Atendida,70,Ana Hernandez,57,F,Dr. Santiago Torres,2,Pediatria,3,Friday,Adulto
+225,105,15,2026-03-21,15:30,Atendida,86,Luis Rodriguez,36,M,Dr. Laura Ramirez,3,Cardiologia,3,Saturday,Adulto
+226,428,13,2026-11-29,17:00,Atendida,60,Ana Castro,31,M,Dr. Andres Lopez,3,Cardiologia,11,Sunday,Adulto
+227,489,12,2026-05-03,07:00,Atendida,60,Juan Martinez,64,M,Dr. Daniel Ramirez,3,Cardiologia,5,Sunday,Adulto mayor
+228,233,2,2026-11-10,16:00,Atendida,99,Camilo Martinez,61,M,Dr. Felipe Lopez,2,Pediatria,11,Tuesday,Adulto mayor
+229,380,11,2026-03-31,08:00,Atendida,94,Diana Torres,74,M,Dr. Carlos Martinez,6,Dermatologia,3,Tuesday,Adulto mayor
+230,84,1,2026-09-12,12:30,Atendida,21,Luis Morales,27,M,Dr. Laura Gomez,6,Dermatologia,9,Saturday,Adulto
+231,400,12,2026-05-18,08:00,Atendida,59,Diana Morales,65,M,Dr. Daniel Ramirez,3,Cardiologia,5,Monday,Adulto mayor
+232,269,5,2026-02-02,11:00,Atendida,70,Andres Rodriguez,43,M,Dr. Daniel Gomez,1,Medicina General,2,Monday,Adulto
+233,29,6,2026-09-13,16:00,Atendida,37,Miguel Rodriguez,81,M,Dr. Laura Lopez,2,Pediatria,9,Sunday,Adulto mayor
+234,53,13,2026-10-21,17:00,Atendida,70,Ana Lopez,25,M,Dr. Andres Lopez,3,Cardiologia,10,Wednesday,Adulto
+235,23,1,2026-01-07,10:00,Atendida,54,Diana Rodriguez,50,M,Dr. Laura Gomez,6,Dermatologia,1,Wednesday,Adulto
+236,77,15,2026-04-02,07:30,Atendida,36,Miguel Lopez,65,M,Dr. Laura Ramirez,3,Cardiologia,4,Thursday,Adulto mayor
+237,469,7,2026-06-13,11:00,Atendida,20,Luis Rodriguez,48,M,Dr. Santiago Morales,1,Medicina General,6,Saturday,Adulto
+238,345,9,2026-01-27,09:00,Cancelada,0,Laura Rodriguez,41,M,Dr. Santiago Torres,2,Pediatria,1,Tuesday,Adulto
+239,489,1,2026-07-25,08:30,Cancelada,0,Juan Martinez,64,M,Dr. Laura Gomez,6,Dermatologia,7,Saturday,Adulto mayor
+240,433,13,2026-06-09,12:00,Atendida,6,Valentina Garcia,7,M,Dr. Andres Lopez,3,Cardiologia,6,Tuesday,Menor de edad
+241,103,6,2026-05-30,16:30,Atendida,36,Valentina Lopez,29,F,Dr. Laura Lopez,2,Pediatria,5,Saturday,Adulto
+242,189,8,2026-10-30,14:00,Atendida,74,Laura Hernandez,83,M,Dr. Santiago Lopez,6,Dermatologia,10,Friday,Adulto mayor
+243,408,13,2026-05-06,09:00,No Asistio,0,Sofia Ramirez,37,M,Dr. Andres Lopez,3,Cardiologia,5,Wednesday,Adulto
+244,120,1,2026-10-05,12:00,No Asistio,0,Jorge Castro,1,M,Dr. Laura Gomez,6,Dermatologia,10,Monday,Menor de edad
+245,389,1,2026-12-03,13:30,Atendida,72,Sofia Martinez,31,F,Dr. Laura Gomez,6,Dermatologia,12,Thursday,Adulto
+246,215,4,2026-09-09,07:00,Atendida,16,Luis Morales,80,F,Dr. Santiago Rodriguez,5,Ortopedia,9,Wednesday,Adulto mayor
+247,472,1,2026-04-29,15:30,Atendida,52,Sofia Castro,35,F,Dr. Laura Gomez,6,Dermatologia,4,Wednesday,Adulto
+248,499,8,2026-02-13,16:00,Atendida,86,Camilo Hernandez,4,M,Dr. Santiago Lopez,6,Dermatologia,2,Friday,Menor de edad
+249,202,14,2026-02-08,16:00,Atendida,21,Laura Castro,17,M,Dr. Laura Rodriguez,4,Ginecologia,2,Sunday,Menor de edad
+250,150,4,2026-05-14,12:30,Atendida,99,Valentina Torres,69,F,Dr. Santiago Rodriguez,5,Ortopedia,5,Thursday,Adulto mayor
+251,163,6,2026-08-20,11:00,Atendida,30,Camilo Gomez,32,F,Dr. Laura Lopez,2,Pediatria,8,Thursday,Adulto
+252,400,3,2026-10-27,08:00,Atendida,62,Diana Morales,65,M,Dr. Andres Rodriguez,6,Dermatologia,10,Tuesday,Adulto mayor
+253,161,8,2026-07-28,08:30,No Asistio,0,Laura Castro,7,M,Dr. Santiago Lopez,6,Dermatologia,7,Tuesday,Menor de edad
+254,232,4,2026-06-07,14:30,Cancelada,0,Camilo Garcia,74,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Sunday,Adulto mayor
+255,81,2,2026-12-18,11:00,Atendida,114,Andres Castro,39,F,Dr. Felipe Lopez,2,Pediatria,12,Friday,Adulto
+256,76,6,2026-02-16,10:30,Atendida,11,Diana Morales,13,F,Dr. Laura Lopez,2,Pediatria,2,Monday,Menor de edad
+257,154,11,2026-05-14,09:00,No Asistio,0,Pedro Morales,69,F,Dr. Carlos Martinez,6,Dermatologia,5,Thursday,Adulto mayor
+258,232,14,2026-10-12,15:00,Atendida,18,Camilo Garcia,74,F,Dr. Laura Rodriguez,4,Ginecologia,10,Monday,Adulto mayor
+259,407,13,2026-03-13,08:00,Atendida,104,Miguel Castro,79,F,Dr. Andres Lopez,3,Cardiologia,3,Friday,Adulto mayor
+260,67,4,2026-04-12,13:30,Atendida,87,Juan Castro,11,F,Dr. Santiago Rodriguez,5,Ortopedia,4,Sunday,Menor de edad
+261,299,2,2026-10-28,11:00,Atendida,13,Camilo Garcia,44,F,Dr. Felipe Lopez,2,Pediatria,10,Wednesday,Adulto
+262,463,4,2026-11-27,14:00,Atendida,113,Camilo Martinez,9,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Friday,Menor de edad
+263,415,14,2026-06-19,08:00,No Asistio,0,Pedro Morales,11,M,Dr. Laura Rodriguez,4,Ginecologia,6,Friday,Menor de edad
+264,87,1,2026-10-21,13:30,Atendida,53,Valentina Garcia,6,F,Dr. Laura Gomez,6,Dermatologia,10,Wednesday,Menor de edad
+265,219,11,2026-03-30,12:00,No Asistio,0,Juan Torres,58,M,Dr. Carlos Martinez,6,Dermatologia,3,Monday,Adulto
+266,144,5,2026-08-17,09:00,Atendida,83,Laura Lopez,9,M,Dr. Daniel Gomez,1,Medicina General,8,Monday,Menor de edad
+267,332,4,2026-06-01,14:30,Cancelada,0,Paula Ramirez,66,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Monday,Adulto mayor
+268,32,8,2026-02-14,11:30,Atendida,30,Diana Ramirez,63,F,Dr. Santiago Lopez,6,Dermatologia,2,Saturday,Adulto mayor
+269,453,11,2026-09-27,10:00,No Asistio,0,Juan Morales,46,F,Dr. Carlos Martinez,6,Dermatologia,9,Sunday,Adulto
+270,366,13,2026-07-03,14:30,Atendida,77,Juan Martinez,21,F,Dr. Andres Lopez,3,Cardiologia,7,Friday,Adulto
+271,165,9,2026-07-18,11:00,Atendida,81,Ana Martinez,61,F,Dr. Santiago Torres,2,Pediatria,7,Saturday,Adulto mayor
+272,16,4,2026-05-24,07:30,Atendida,103,Ana Hernandez,51,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Sunday,Adulto
+273,120,10,2026-03-23,08:00,Atendida,39,Jorge Castro,1,M,Dr. Valentina Morales,3,Cardiologia,3,Monday,Menor de edad
+274,418,9,2026-01-29,10:30,Atendida,112,Andres Torres,66,M,Dr. Santiago Torres,2,Pediatria,1,Thursday,Adulto mayor
+275,89,14,2026-04-01,10:30,Cancelada,0,Pedro Hernandez,71,M,Dr. Laura Rodriguez,4,Ginecologia,4,Wednesday,Adulto mayor
+276,184,12,2026-10-30,07:30,No Asistio,0,Pedro Hernandez,28,M,Dr. Daniel Ramirez,3,Cardiologia,10,Friday,Adulto
+277,73,10,2026-10-16,10:30,Atendida,27,Ana Garcia,51,F,Dr. Valentina Morales,3,Cardiologia,10,Friday,Adulto
+278,20,8,2026-02-16,07:00,Atendida,7,Sofia Lopez,18,M,Dr. Santiago Lopez,6,Dermatologia,2,Monday,Adulto
+279,245,9,2026-01-01,12:00,Cancelada,0,Camilo Gomez,27,M,Dr. Santiago Torres,2,Pediatria,1,Thursday,Adulto
+280,368,6,2026-04-01,12:00,Atendida,80,Andres Torres,63,M,Dr. Laura Lopez,2,Pediatria,4,Wednesday,Adulto mayor
+281,470,12,2026-03-14,08:30,No Asistio,0,Jorge Hernandez,50,M,Dr. Daniel Ramirez,3,Cardiologia,3,Saturday,Adulto
+282,361,6,2026-12-06,13:00,Atendida,46,Juan Martinez,19,M,Dr. Laura Lopez,2,Pediatria,12,Sunday,Adulto
+283,500,3,2026-03-22,13:30,Atendida,27,Miguel Morales,48,M,Dr. Andres Rodriguez,6,Dermatologia,3,Sunday,Adulto
+284,496,12,2026-10-15,16:30,Atendida,80,Luis Martinez,90,F,Dr. Daniel Ramirez,3,Cardiologia,10,Thursday,Adulto mayor
+285,90,14,2026-07-13,11:30,Atendida,98,Miguel Gomez,15,F,Dr. Laura Rodriguez,4,Ginecologia,7,Monday,Menor de edad
+286,486,1,2026-12-26,16:30,Cancelada,0,Paula Rodriguez,74,F,Dr. Laura Gomez,6,Dermatologia,12,Saturday,Adulto mayor
+287,495,13,2026-10-18,07:00,Atendida,108,Andres Ramirez,9,M,Dr. Andres Lopez,3,Cardiologia,10,Sunday,Menor de edad
+288,114,10,2026-11-24,16:00,No Asistio,0,Diana Ramirez,85,F,Dr. Valentina Morales,3,Cardiologia,11,Tuesday,Adulto mayor
+289,170,3,2026-02-09,10:30,No Asistio,0,Jorge Lopez,10,F,Dr. Andres Rodriguez,6,Dermatologia,2,Monday,Menor de edad
+290,326,3,2026-02-15,17:30,Atendida,38,Valentina Martinez,17,M,Dr. Andres Rodriguez,6,Dermatologia,2,Sunday,Menor de edad
+291,128,4,2026-12-21,08:30,Atendida,18,Paula Torres,81,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Monday,Adulto mayor
+292,1,12,2026-01-25,13:30,Atendida,26,Diana Garcia,6,M,Dr. Daniel Ramirez,3,Cardiologia,1,Sunday,Menor de edad
+293,212,15,2026-09-10,13:30,Atendida,17,Diana Morales,80,F,Dr. Laura Ramirez,3,Cardiologia,9,Thursday,Adulto mayor
+294,246,14,2026-10-23,17:00,Atendida,14,Miguel Martinez,37,M,Dr. Laura Rodriguez,4,Ginecologia,10,Friday,Adulto
+295,434,13,2026-01-18,11:00,Atendida,18,Valentina Ramirez,71,F,Dr. Andres Lopez,3,Cardiologia,1,Sunday,Adulto mayor
+296,176,2,2026-03-29,13:00,Atendida,75,Jorge Ramirez,82,M,Dr. Felipe Lopez,2,Pediatria,3,Sunday,Adulto mayor
+297,48,15,2026-06-23,16:30,Atendida,60,Ana Hernandez,53,F,Dr. Laura Ramirez,3,Cardiologia,6,Tuesday,Adulto
+298,85,11,2026-11-07,13:00,Atendida,47,Ana Garcia,65,M,Dr. Carlos Martinez,6,Dermatologia,11,Saturday,Adulto mayor
+299,499,4,2026-04-08,13:30,Atendida,43,Camilo Hernandez,4,M,Dr. Santiago Rodriguez,5,Ortopedia,4,Wednesday,Menor de edad
+300,50,4,2026-01-26,13:30,Atendida,51,Sofia Torres,53,M,Dr. Santiago Rodriguez,5,Ortopedia,1,Monday,Adulto
+301,219,1,2026-02-14,11:30,Atendida,8,Juan Torres,58,M,Dr. Laura Gomez,6,Dermatologia,2,Saturday,Adulto
+302,88,4,2026-11-23,11:00,Atendida,19,Sofia Martinez,82,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Monday,Adulto mayor
+303,402,5,2026-07-23,14:30,Cancelada,0,Paula Morales,84,F,Dr. Daniel Gomez,1,Medicina General,7,Thursday,Adulto mayor
+304,47,5,2026-11-25,15:30,Atendida,118,Laura Morales,74,M,Dr. Daniel Gomez,1,Medicina General,11,Wednesday,Adulto mayor
+305,190,7,2026-04-06,14:00,Atendida,64,Paula Gomez,12,M,Dr. Santiago Morales,1,Medicina General,4,Monday,Menor de edad
+306,116,5,2026-05-18,16:00,Atendida,94,Andres Torres,42,M,Dr. Daniel Gomez,1,Medicina General,5,Monday,Adulto
+307,50,11,2026-02-13,17:30,Cancelada,0,Sofia Torres,53,M,Dr. Carlos Martinez,6,Dermatologia,2,Friday,Adulto
+308,498,7,2026-10-29,10:00,Cancelada,0,Maria Lopez,18,F,Dr. Santiago Morales,1,Medicina General,10,Thursday,Adulto
+309,268,14,2026-08-03,15:30,Atendida,35,Camilo Garcia,44,M,Dr. Laura Rodriguez,4,Ginecologia,8,Monday,Adulto
+310,154,8,2026-02-10,13:00,Atendida,120,Pedro Morales,69,F,Dr. Santiago Lopez,6,Dermatologia,2,Tuesday,Adulto mayor
+311,410,9,2026-10-20,17:00,Atendida,101,Camilo Ramirez,9,M,Dr. Santiago Torres,2,Pediatria,10,Tuesday,Menor de edad
+312,89,8,2026-03-27,10:00,Atendida,59,Pedro Hernandez,71,M,Dr. Santiago Lopez,6,Dermatologia,3,Friday,Adulto mayor
+313,350,2,2026-08-11,10:00,Cancelada,0,Diana Castro,72,M,Dr. Felipe Lopez,2,Pediatria,8,Tuesday,Adulto mayor
+314,164,5,2026-02-04,08:30,Atendida,75,Valentina Gomez,80,F,Dr. Daniel Gomez,1,Medicina General,2,Wednesday,Adulto mayor
+315,439,6,2026-05-22,15:30,No Asistio,0,Jorge Gomez,51,M,Dr. Laura Lopez,2,Pediatria,5,Friday,Adulto
+316,403,1,2026-12-25,16:30,Atendida,24,Sofia Morales,61,F,Dr. Laura Gomez,6,Dermatologia,12,Friday,Adulto mayor
+317,291,3,2026-10-29,16:00,No Asistio,0,Diana Ramirez,29,F,Dr. Andres Rodriguez,6,Dermatologia,10,Thursday,Adulto
+318,400,10,2026-02-21,11:30,Cancelada,0,Diana Morales,65,M,Dr. Valentina Morales,3,Cardiologia,2,Saturday,Adulto mayor
+319,197,5,2026-12-02,14:30,Atendida,40,Sofia Rodriguez,69,F,Dr. Daniel Gomez,1,Medicina General,12,Wednesday,Adulto mayor
+320,74,7,2026-11-13,16:30,Atendida,118,Andres Garcia,59,M,Dr. Santiago Morales,1,Medicina General,11,Friday,Adulto
+321,170,15,2026-12-20,10:00,Atendida,39,Jorge Lopez,10,F,Dr. Laura Ramirez,3,Cardiologia,12,Sunday,Menor de edad
+322,191,15,2026-01-11,12:30,Atendida,112,Ana Torres,89,F,Dr. Laura Ramirez,3,Cardiologia,1,Sunday,Adulto mayor
+323,440,8,2026-12-23,17:00,No Asistio,0,Ana Torres,11,M,Dr. Santiago Lopez,6,Dermatologia,12,Wednesday,Menor de edad
+324,69,4,2026-06-03,14:30,Atendida,58,Jorge Rodriguez,73,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Wednesday,Adulto mayor
+325,331,10,2026-02-15,10:30,Atendida,110,Miguel Rodriguez,9,M,Dr. Valentina Morales,3,Cardiologia,2,Sunday,Menor de edad
+326,380,7,2026-09-06,15:30,Cancelada,0,Diana Torres,74,M,Dr. Santiago Morales,1,Medicina General,9,Sunday,Adulto mayor
+327,406,9,2026-03-23,08:30,Atendida,56,Juan Lopez,57,M,Dr. Santiago Torres,2,Pediatria,3,Monday,Adulto
+328,400,3,2026-09-26,16:00,Atendida,117,Diana Morales,65,M,Dr. Andres Rodriguez,6,Dermatologia,9,Saturday,Adulto mayor
+329,103,14,2026-01-30,10:00,Atendida,51,Valentina Lopez,29,F,Dr. Laura Rodriguez,4,Ginecologia,1,Friday,Adulto
+330,102,12,2026-05-21,12:30,Atendida,86,Valentina Hernandez,45,M,Dr. Daniel Ramirez,3,Cardiologia,5,Thursday,Adulto
+331,64,15,2026-12-15,07:00,Atendida,81,Juan Morales,70,F,Dr. Laura Ramirez,3,Cardiologia,12,Tuesday,Adulto mayor
+332,91,8,2026-08-31,16:30,Atendida,112,Laura Martinez,70,F,Dr. Santiago Lopez,6,Dermatologia,8,Monday,Adulto mayor
+333,133,15,2026-12-19,08:30,Atendida,11,Miguel Lopez,16,M,Dr. Laura Ramirez,3,Cardiologia,12,Saturday,Menor de edad
+334,438,3,2026-10-20,10:00,Atendida,91,Ana Hernandez,45,F,Dr. Andres Rodriguez,6,Dermatologia,10,Tuesday,Adulto
+335,138,4,2026-11-30,13:00,Cancelada,0,Camilo Lopez,82,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Monday,Adulto mayor
+336,350,13,2026-01-05,14:00,Atendida,81,Diana Castro,72,M,Dr. Andres Lopez,3,Cardiologia,1,Monday,Adulto mayor
+337,5,13,2026-04-25,11:30,Atendida,95,Andres Lopez,38,F,Dr. Andres Lopez,3,Cardiologia,4,Saturday,Adulto
+338,141,11,2026-08-05,13:30,Atendida,32,Ana Garcia,43,M,Dr. Carlos Martinez,6,Dermatologia,8,Wednesday,Adulto
+339,155,8,2026-12-13,15:30,Atendida,5,Jorge Morales,73,F,Dr. Santiago Lopez,6,Dermatologia,12,Sunday,Adulto mayor
+340,340,9,2026-07-11,15:30,Atendida,18,Jorge Morales,68,M,Dr. Santiago Torres,2,Pediatria,7,Saturday,Adulto mayor
+341,33,8,2026-06-22,11:30,Cancelada,0,Maria Ramirez,40,F,Dr. Santiago Lopez,6,Dermatologia,6,Monday,Adulto
+342,336,5,2026-12-31,17:30,Atendida,71,Valentina Torres,55,F,Dr. Daniel Gomez,1,Medicina General,12,Thursday,Adulto
+343,124,13,2026-01-30,16:30,Atendida,92,Luis Castro,85,M,Dr. Andres Lopez,3,Cardiologia,1,Friday,Adulto mayor
+344,370,3,2026-01-14,17:30,No Asistio,0,Sofia Torres,15,M,Dr. Andres Rodriguez,6,Dermatologia,1,Wednesday,Menor de edad
+345,465,5,2026-08-03,13:30,Atendida,79,Camilo Lopez,6,M,Dr. Daniel Gomez,1,Medicina General,8,Monday,Menor de edad
+346,293,12,2026-04-08,12:00,Atendida,86,Andres Rodriguez,81,F,Dr. Daniel Ramirez,3,Cardiologia,4,Wednesday,Adulto mayor
+347,244,13,2026-12-10,12:30,Cancelada,0,Diana Hernandez,81,M,Dr. Andres Lopez,3,Cardiologia,12,Thursday,Adulto mayor
+348,337,14,2026-10-13,09:30,Atendida,21,Paula Hernandez,10,F,Dr. Laura Rodriguez,4,Ginecologia,10,Tuesday,Menor de edad
+349,133,12,2026-10-14,09:30,Atendida,33,Miguel Lopez,16,M,Dr. Daniel Ramirez,3,Cardiologia,10,Wednesday,Menor de edad
+350,115,6,2026-06-07,13:30,Atendida,79,Laura Garcia,65,M,Dr. Laura Lopez,2,Pediatria,6,Sunday,Adulto mayor
+351,238,5,2026-03-02,14:00,Cancelada,0,Jorge Hernandez,37,M,Dr. Daniel Gomez,1,Medicina General,3,Monday,Adulto
+352,298,10,2026-11-14,08:30,Cancelada,0,Valentina Martinez,33,M,Dr. Valentina Morales,3,Cardiologia,11,Saturday,Adulto
+353,62,9,2026-12-15,13:30,Atendida,116,Jorge Castro,85,M,Dr. Santiago Torres,2,Pediatria,12,Tuesday,Adulto mayor
+354,78,14,2026-03-12,10:30,Atendida,77,Pedro Ramirez,9,F,Dr. Laura Rodriguez,4,Ginecologia,3,Thursday,Menor de edad
+355,465,15,2026-08-23,09:30,Cancelada,0,Camilo Lopez,6,M,Dr. Laura Ramirez,3,Cardiologia,8,Sunday,Menor de edad
+356,399,3,2026-02-11,14:30,Atendida,27,Sofia Garcia,10,F,Dr. Andres Rodriguez,6,Dermatologia,2,Wednesday,Menor de edad
+357,325,6,2026-01-30,07:30,Atendida,102,Camilo Morales,1,M,Dr. Laura Lopez,2,Pediatria,1,Friday,Menor de edad
+358,87,13,2026-10-23,09:30,Cancelada,0,Valentina Garcia,6,F,Dr. Andres Lopez,3,Cardiologia,10,Friday,Menor de edad
+359,46,13,2026-03-08,16:30,Atendida,56,Luis Hernandez,28,F,Dr. Andres Lopez,3,Cardiologia,3,Sunday,Adulto
+360,495,7,2026-09-02,13:00,Atendida,30,Andres Ramirez,9,M,Dr. Santiago Morales,1,Medicina General,9,Wednesday,Menor de edad
+361,192,12,2026-01-08,12:00,Atendida,5,Luis Morales,48,M,Dr. Daniel Ramirez,3,Cardiologia,1,Thursday,Adulto
+362,376,11,2026-05-08,10:30,Atendida,18,Laura Torres,23,F,Dr. Carlos Martinez,6,Dermatologia,5,Friday,Adulto
+363,258,7,2026-10-29,11:00,Atendida,10,Valentina Martinez,58,M,Dr. Santiago Morales,1,Medicina General,10,Thursday,Adulto
+364,486,5,2026-05-29,14:30,Atendida,92,Paula Rodriguez,74,F,Dr. Daniel Gomez,1,Medicina General,5,Friday,Adulto mayor
+365,176,3,2026-09-08,12:00,Atendida,108,Jorge Ramirez,82,M,Dr. Andres Rodriguez,6,Dermatologia,9,Tuesday,Adulto mayor
+366,10,7,2026-04-27,10:00,Atendida,7,Diana Martinez,69,F,Dr. Santiago Morales,1,Medicina General,4,Monday,Adulto mayor
+367,259,10,2026-03-28,08:30,Atendida,106,Sofia Ramirez,71,M,Dr. Valentina Morales,3,Cardiologia,3,Saturday,Adulto mayor
+368,193,1,2026-11-24,11:00,Atendida,11,Miguel Castro,45,M,Dr. Laura Gomez,6,Dermatologia,11,Tuesday,Adulto
+369,56,11,2026-12-01,07:00,Atendida,58,Camilo Castro,13,F,Dr. Carlos Martinez,6,Dermatologia,12,Tuesday,Menor de edad
+370,195,8,2026-03-05,15:30,Atendida,24,Laura Hernandez,35,M,Dr. Santiago Lopez,6,Dermatologia,3,Thursday,Adulto
+371,356,4,2026-12-18,17:00,Atendida,89,Sofia Castro,48,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Friday,Adulto
+372,340,2,2026-09-24,11:00,Atendida,120,Jorge Morales,68,M,Dr. Felipe Lopez,2,Pediatria,9,Thursday,Adulto mayor
+373,262,2,2026-11-13,08:30,Atendida,18,Juan Ramirez,61,M,Dr. Felipe Lopez,2,Pediatria,11,Friday,Adulto mayor
+374,102,8,2026-11-08,10:30,Cancelada,0,Valentina Hernandez,45,M,Dr. Santiago Lopez,6,Dermatologia,11,Sunday,Adulto
+375,184,4,2026-12-27,13:30,Atendida,75,Pedro Hernandez,28,M,Dr. Santiago Rodriguez,5,Ortopedia,12,Sunday,Adulto
+376,467,8,2026-04-17,14:30,Atendida,6,Luis Gomez,83,F,Dr. Santiago Lopez,6,Dermatologia,4,Friday,Adulto mayor
+377,46,11,2026-02-26,16:30,Atendida,16,Luis Hernandez,28,F,Dr. Carlos Martinez,6,Dermatologia,2,Thursday,Adulto
+378,262,13,2026-02-08,08:30,Atendida,63,Juan Ramirez,61,M,Dr. Andres Lopez,3,Cardiologia,2,Sunday,Adulto mayor
+379,136,5,2026-08-26,07:00,Cancelada,0,Valentina Castro,58,F,Dr. Daniel Gomez,1,Medicina General,8,Wednesday,Adulto
+380,21,14,2026-05-29,12:30,Atendida,19,Maria Gomez,15,F,Dr. Laura Rodriguez,4,Ginecologia,5,Friday,Menor de edad
+381,436,2,2026-01-24,07:00,Atendida,26,Maria Martinez,35,M,Dr. Felipe Lopez,2,Pediatria,1,Saturday,Adulto
+382,184,6,2026-08-13,16:30,Cancelada,0,Pedro Hernandez,28,M,Dr. Laura Lopez,2,Pediatria,8,Thursday,Adulto
+383,191,2,2026-06-25,09:00,Atendida,63,Ana Torres,89,F,Dr. Felipe Lopez,2,Pediatria,6,Thursday,Adulto mayor
+384,428,5,2026-07-17,14:30,Atendida,107,Ana Castro,31,M,Dr. Daniel Gomez,1,Medicina General,7,Friday,Adulto
+385,58,3,2026-03-09,07:00,Atendida,80,Camilo Lopez,22,M,Dr. Andres Rodriguez,6,Dermatologia,3,Monday,Adulto
+386,411,8,2026-10-19,17:30,Atendida,53,Maria Castro,87,M,Dr. Santiago Lopez,6,Dermatologia,10,Monday,Adulto mayor
+387,184,13,2026-11-10,07:00,Atendida,67,Pedro Hernandez,28,M,Dr. Andres Lopez,3,Cardiologia,11,Tuesday,Adulto
+388,455,2,2026-07-30,14:00,Atendida,88,Miguel Ramirez,9,F,Dr. Felipe Lopez,2,Pediatria,7,Thursday,Menor de edad
+389,7,6,2026-12-27,17:00,No Asistio,0,Luis Hernandez,82,M,Dr. Laura Lopez,2,Pediatria,12,Sunday,Adulto mayor
+390,448,11,2026-06-23,15:00,Atendida,98,Maria Gomez,31,M,Dr. Carlos Martinez,6,Dermatologia,6,Tuesday,Adulto
+391,247,4,2026-06-27,17:30,Atendida,110,Laura Hernandez,16,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Saturday,Menor de edad
+392,457,9,2026-11-10,07:00,Atendida,25,Sofia Garcia,3,M,Dr. Santiago Torres,2,Pediatria,11,Tuesday,Menor de edad
+393,435,9,2026-08-29,14:00,Atendida,67,Laura Castro,16,M,Dr. Santiago Torres,2,Pediatria,8,Saturday,Menor de edad
+394,124,6,2026-06-19,11:00,Atendida,75,Luis Castro,85,M,Dr. Laura Lopez,2,Pediatria,6,Friday,Adulto mayor
+395,194,11,2026-07-26,10:00,Atendida,107,Laura Castro,43,M,Dr. Carlos Martinez,6,Dermatologia,7,Sunday,Adulto
+396,230,10,2026-02-15,14:30,Atendida,68,Jorge Ramirez,78,M,Dr. Valentina Morales,3,Cardiologia,2,Sunday,Adulto mayor
+397,335,12,2026-01-10,08:30,Atendida,76,Andres Gomez,8,M,Dr. Daniel Ramirez,3,Cardiologia,1,Saturday,Menor de edad
+398,1,9,2026-02-16,16:30,Cancelada,0,Diana Garcia,6,M,Dr. Santiago Torres,2,Pediatria,2,Monday,Menor de edad
+399,106,9,2026-12-02,17:30,No Asistio,0,Andres Castro,52,M,Dr. Santiago Torres,2,Pediatria,12,Wednesday,Adulto
+400,423,6,2026-01-28,10:30,Atendida,103,Andres Ramirez,80,F,Dr. Laura Lopez,2,Pediatria,1,Wednesday,Adulto mayor
+401,308,10,2026-08-31,17:30,Atendida,19,Andres Hernandez,90,M,Dr. Valentina Morales,3,Cardiologia,8,Monday,Adulto mayor
+402,389,2,2026-12-04,10:00,Atendida,111,Sofia Martinez,31,F,Dr. Felipe Lopez,2,Pediatria,12,Friday,Adulto
+403,494,11,2026-05-30,15:30,Atendida,10,Laura Hernandez,12,M,Dr. Carlos Martinez,6,Dermatologia,5,Saturday,Menor de edad
+404,85,15,2026-09-10,09:30,Atendida,83,Ana Garcia,65,M,Dr. Laura Ramirez,3,Cardiologia,9,Thursday,Adulto mayor
+405,97,4,2026-03-03,13:00,Atendida,105,Ana Martinez,23,M,Dr. Santiago Rodriguez,5,Ortopedia,3,Tuesday,Adulto
+406,367,4,2026-06-23,08:30,Atendida,86,Andres Rodriguez,35,M,Dr. Santiago Rodriguez,5,Ortopedia,6,Tuesday,Adulto
+407,345,14,2026-10-29,08:30,Atendida,80,Laura Rodriguez,41,M,Dr. Laura Rodriguez,4,Ginecologia,10,Thursday,Adulto
+408,69,9,2026-09-13,07:00,Atendida,60,Jorge Rodriguez,73,F,Dr. Santiago Torres,2,Pediatria,9,Sunday,Adulto mayor
+409,300,14,2026-09-05,15:00,Atendida,27,Paula Rodriguez,19,F,Dr. Laura Rodriguez,4,Ginecologia,9,Saturday,Adulto
+410,418,12,2026-03-07,08:30,Atendida,82,Andres Torres,66,M,Dr. Daniel Ramirez,3,Cardiologia,3,Saturday,Adulto mayor
+411,165,15,2026-09-16,13:30,No Asistio,0,Ana Martinez,61,F,Dr. Laura Ramirez,3,Cardiologia,9,Wednesday,Adulto mayor
+412,355,15,2026-05-08,11:30,No Asistio,0,Andres Hernandez,29,F,Dr. Laura Ramirez,3,Cardiologia,5,Friday,Adulto
+413,232,5,2026-03-10,09:30,Atendida,118,Camilo Garcia,74,F,Dr. Daniel Gomez,1,Medicina General,3,Tuesday,Adulto mayor
+414,263,12,2026-06-03,15:30,Atendida,75,Jorge Martinez,64,F,Dr. Daniel Ramirez,3,Cardiologia,6,Wednesday,Adulto mayor
+415,112,11,2026-04-13,10:30,Atendida,91,Juan Torres,1,F,Dr. Carlos Martinez,6,Dermatologia,4,Monday,Menor de edad
+416,364,3,2026-11-29,09:30,Atendida,102,Jorge Hernandez,44,F,Dr. Andres Rodriguez,6,Dermatologia,11,Sunday,Adulto
+417,288,6,2026-09-03,16:30,Atendida,119,Laura Garcia,3,M,Dr. Laura Lopez,2,Pediatria,9,Thursday,Menor de edad
+418,274,14,2026-05-27,13:00,Atendida,8,Laura Garcia,4,F,Dr. Laura Rodriguez,4,Ginecologia,5,Wednesday,Menor de edad
+419,75,7,2026-01-28,17:00,Atendida,101,Camilo Rodriguez,2,M,Dr. Santiago Morales,1,Medicina General,1,Wednesday,Menor de edad
+420,83,13,2026-05-27,17:30,Atendida,12,Laura Castro,20,M,Dr. Andres Lopez,3,Cardiologia,5,Wednesday,Adulto
+421,402,12,2026-06-01,10:00,Atendida,62,Paula Morales,84,F,Dr. Daniel Ramirez,3,Cardiologia,6,Monday,Adulto mayor
+422,316,2,2026-12-12,15:00,Atendida,76,Ana Hernandez,57,F,Dr. Felipe Lopez,2,Pediatria,12,Saturday,Adulto
+423,122,7,2026-09-19,11:00,No Asistio,0,Paula Hernandez,57,F,Dr. Santiago Morales,1,Medicina General,9,Saturday,Adulto
+424,214,7,2026-12-17,12:00,Atendida,37,Paula Garcia,76,M,Dr. Santiago Morales,1,Medicina General,12,Thursday,Adulto mayor
+425,318,4,2026-08-15,10:30,Cancelada,0,Miguel Ramirez,8,M,Dr. Santiago Rodriguez,5,Ortopedia,8,Saturday,Menor de edad
+426,379,9,2026-11-05,10:00,Atendida,27,Juan Hernandez,10,M,Dr. Santiago Torres,2,Pediatria,11,Thursday,Menor de edad
+427,39,11,2026-04-06,09:00,Atendida,59,Laura Garcia,52,M,Dr. Carlos Martinez,6,Dermatologia,4,Monday,Adulto
+428,285,5,2026-05-16,09:00,Atendida,37,Paula Garcia,26,M,Dr. Daniel Gomez,1,Medicina General,5,Saturday,Adulto
+429,170,1,2026-08-27,09:00,Atendida,46,Jorge Lopez,10,F,Dr. Laura Gomez,6,Dermatologia,8,Thursday,Menor de edad
+430,27,10,2026-11-17,16:30,Atendida,78,Maria Garcia,56,F,Dr. Valentina Morales,3,Cardiologia,11,Tuesday,Adulto
+431,184,9,2026-02-07,12:00,No Asistio,0,Pedro Hernandez,28,M,Dr. Santiago Torres,2,Pediatria,2,Saturday,Adulto
+432,35,9,2026-09-16,09:30,Atendida,56,Maria Hernandez,9,F,Dr. Santiago Torres,2,Pediatria,9,Wednesday,Menor de edad
+433,179,2,2026-04-24,10:30,Atendida,42,Diana Castro,62,M,Dr. Felipe Lopez,2,Pediatria,4,Friday,Adulto mayor
+434,487,4,2026-11-13,15:30,No Asistio,0,Miguel Ramirez,51,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Friday,Adulto
+435,386,14,2026-11-29,07:00,Atendida,62,Jorge Garcia,44,F,Dr. Laura Rodriguez,4,Ginecologia,11,Sunday,Adulto
+436,464,4,2026-11-25,16:00,No Asistio,0,Juan Garcia,26,F,Dr. Santiago Rodriguez,5,Ortopedia,11,Wednesday,Adulto
+437,454,11,2026-06-14,13:00,Atendida,74,Diana Torres,24,F,Dr. Carlos Martinez,6,Dermatologia,6,Sunday,Adulto
+438,145,12,2026-01-13,15:30,Atendida,70,Jorge Ramirez,70,M,Dr. Daniel Ramirez,3,Cardiologia,1,Tuesday,Adulto mayor
+439,250,8,2026-01-23,11:00,Atendida,15,Maria Lopez,15,M,Dr. Santiago Lopez,6,Dermatologia,1,Friday,Menor de edad
+440,86,2,2026-10-03,15:00,Atendida,31,Luis Gomez,12,M,Dr. Felipe Lopez,2,Pediatria,10,Saturday,Menor de edad
+441,323,11,2026-04-20,17:30,Cancelada,0,Valentina Castro,27,F,Dr. Carlos Martinez,6,Dermatologia,4,Monday,Adulto
+442,276,4,2026-12-26,13:00,Atendida,24,Sofia Torres,19,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Saturday,Adulto
+443,236,1,2026-06-19,07:00,Atendida,27,Sofia Torres,43,M,Dr. Laura Gomez,6,Dermatologia,6,Friday,Adulto
+444,129,13,2026-10-13,08:00,No Asistio,0,Laura Torres,64,M,Dr. Andres Lopez,3,Cardiologia,10,Tuesday,Adulto mayor
+445,199,7,2026-08-19,17:30,Atendida,7,Laura Morales,68,M,Dr. Santiago Morales,1,Medicina General,8,Wednesday,Adulto mayor
+446,345,7,2026-03-02,15:00,Atendida,84,Laura Rodriguez,41,M,Dr. Santiago Morales,1,Medicina General,3,Monday,Adulto
+447,388,2,2026-10-27,07:00,Atendida,69,Miguel Castro,25,M,Dr. Felipe Lopez,2,Pediatria,10,Tuesday,Adulto
+448,149,2,2026-12-18,11:00,Atendida,61,Juan Ramirez,39,M,Dr. Felipe Lopez,2,Pediatria,12,Friday,Adulto
+449,203,7,2026-12-05,07:30,Atendida,33,Juan Gomez,71,M,Dr. Santiago Morales,1,Medicina General,12,Saturday,Adulto mayor
+450,383,3,2026-07-20,15:30,No Asistio,0,Camilo Morales,59,M,Dr. Andres Rodriguez,6,Dermatologia,7,Monday,Adulto
+451,153,3,2026-12-13,17:30,No Asistio,0,Andres Torres,22,M,Dr. Andres Rodriguez,6,Dermatologia,12,Sunday,Adulto
+452,284,1,2026-10-12,09:00,Atendida,78,Andres Torres,89,M,Dr. Laura Gomez,6,Dermatologia,10,Monday,Adulto mayor
+453,202,10,2026-10-03,15:00,Atendida,100,Laura Castro,17,M,Dr. Valentina Morales,3,Cardiologia,10,Saturday,Menor de edad
+454,463,12,2026-06-26,10:30,No Asistio,0,Camilo Martinez,9,M,Dr. Daniel Ramirez,3,Cardiologia,6,Friday,Menor de edad
+455,263,14,2026-03-14,09:00,Atendida,111,Jorge Martinez,64,F,Dr. Laura Rodriguez,4,Ginecologia,3,Saturday,Adulto mayor
+456,100,5,2026-02-28,09:00,Cancelada,0,Camilo Rodriguez,49,F,Dr. Daniel Gomez,1,Medicina General,2,Saturday,Adulto
+457,282,15,2026-08-25,17:00,Atendida,13,Camilo Hernandez,37,F,Dr. Laura Ramirez,3,Cardiologia,8,Tuesday,Adulto
+458,51,5,2026-04-12,16:30,No Asistio,0,Valentina Gomez,87,F,Dr. Daniel Gomez,1,Medicina General,4,Sunday,Adulto mayor
+459,66,6,2026-12-10,17:00,Atendida,84,Diana Hernandez,65,F,Dr. Laura Lopez,2,Pediatria,12,Thursday,Adulto mayor
+460,461,2,2026-04-10,12:30,Atendida,83,Valentina Martinez,88,M,Dr. Felipe Lopez,2,Pediatria,4,Friday,Adulto mayor
+461,157,11,2026-12-22,16:00,Atendida,51,Pedro Gomez,34,M,Dr. Carlos Martinez,6,Dermatologia,12,Tuesday,Adulto
+462,162,13,2026-08-08,09:00,Atendida,105,Ana Rodriguez,84,F,Dr. Andres Lopez,3,Cardiologia,8,Saturday,Adulto mayor
+463,365,4,2026-11-25,13:30,Cancelada,0,Sofia Garcia,42,F,Dr. Santiago Rodriguez,5,Ortopedia,11,Wednesday,Adulto
+464,348,3,2026-06-19,14:30,Atendida,104,Valentina Rodriguez,12,M,Dr. Andres Rodriguez,6,Dermatologia,6,Friday,Menor de edad
+465,250,5,2026-10-10,08:00,Atendida,15,Maria Lopez,15,M,Dr. Daniel Gomez,1,Medicina General,10,Saturday,Menor de edad
+466,144,14,2026-03-13,15:00,Atendida,118,Laura Lopez,9,M,Dr. Laura Rodriguez,4,Ginecologia,3,Friday,Menor de edad
+467,40,11,2026-02-08,07:00,Cancelada,0,Paula Castro,58,F,Dr. Carlos Martinez,6,Dermatologia,2,Sunday,Adulto
+468,208,10,2026-10-30,10:00,Atendida,74,Maria Rodriguez,52,M,Dr. Valentina Morales,3,Cardiologia,10,Friday,Adulto
+469,277,15,2026-08-30,17:00,Atendida,33,Miguel Torres,73,F,Dr. Laura Ramirez,3,Cardiologia,8,Sunday,Adulto mayor
+470,396,15,2026-10-29,11:00,Atendida,70,Camilo Garcia,76,F,Dr. Laura Ramirez,3,Cardiologia,10,Thursday,Adulto mayor
+471,204,2,2026-07-06,15:00,Atendida,113,Laura Martinez,82,M,Dr. Felipe Lopez,2,Pediatria,7,Monday,Adulto mayor
+472,315,13,2026-12-17,09:00,Atendida,27,Luis Gomez,89,M,Dr. Andres Lopez,3,Cardiologia,12,Thursday,Adulto mayor
+473,486,10,2026-10-17,17:00,Atendida,66,Paula Rodriguez,74,F,Dr. Valentina Morales,3,Cardiologia,10,Saturday,Adulto mayor
+474,21,6,2026-04-23,14:00,Atendida,52,Maria Gomez,15,F,Dr. Laura Lopez,2,Pediatria,4,Thursday,Menor de edad
+475,22,4,2026-12-09,10:30,Atendida,63,Andres Martinez,88,M,Dr. Santiago Rodriguez,5,Ortopedia,12,Wednesday,Adulto mayor
+476,24,15,2026-01-21,17:30,Atendida,71,Diana Hernandez,68,M,Dr. Laura Ramirez,3,Cardiologia,1,Wednesday,Adulto mayor
+477,425,11,2026-05-21,11:00,Atendida,53,Pedro Morales,22,M,Dr. Carlos Martinez,6,Dermatologia,5,Thursday,Adulto
+478,301,6,2026-12-01,08:30,Atendida,33,Valentina Torres,72,M,Dr. Laura Lopez,2,Pediatria,12,Tuesday,Adulto mayor
+479,208,9,2026-06-30,12:30,Cancelada,0,Maria Rodriguez,52,M,Dr. Santiago Torres,2,Pediatria,6,Tuesday,Adulto
+480,310,15,2026-01-04,15:00,Atendida,34,Juan Gomez,39,M,Dr. Laura Ramirez,3,Cardiologia,1,Sunday,Adulto
+481,264,2,2026-11-26,11:00,Atendida,25,Pedro Castro,76,M,Dr. Felipe Lopez,2,Pediatria,11,Thursday,Adulto mayor
+482,309,6,2026-03-02,17:00,Atendida,47,Andres Torres,15,F,Dr. Laura Lopez,2,Pediatria,3,Monday,Menor de edad
+483,59,12,2026-09-04,17:30,Atendida,80,Paula Hernandez,28,M,Dr. Daniel Ramirez,3,Cardiologia,9,Friday,Adulto
+484,332,3,2026-07-30,07:00,Atendida,78,Paula Ramirez,66,F,Dr. Andres Rodriguez,6,Dermatologia,7,Thursday,Adulto mayor
+485,83,10,2026-03-10,17:00,Cancelada,0,Laura Castro,20,M,Dr. Valentina Morales,3,Cardiologia,3,Tuesday,Adulto
+486,29,3,2026-03-27,11:00,Atendida,56,Miguel Rodriguez,81,M,Dr. Andres Rodriguez,6,Dermatologia,3,Friday,Adulto mayor
+487,497,10,2026-10-16,17:00,Cancelada,0,Camilo Ramirez,66,F,Dr. Valentina Morales,3,Cardiologia,10,Friday,Adulto mayor
+488,339,12,2026-05-26,08:00,Atendida,65,Pedro Garcia,80,M,Dr. Daniel Ramirez,3,Cardiologia,5,Tuesday,Adulto mayor
+489,247,14,2026-03-29,10:30,Atendida,106,Laura Hernandez,16,F,Dr. Laura Rodriguez,4,Ginecologia,3,Sunday,Menor de edad
+490,421,10,2026-04-04,16:30,Atendida,92,Ana Martinez,20,F,Dr. Valentina Morales,3,Cardiologia,4,Saturday,Adulto
+491,473,6,2026-08-21,16:00,Atendida,54,Laura Torres,11,M,Dr. Laura Lopez,2,Pediatria,8,Friday,Menor de edad
+492,56,3,2026-01-09,10:30,Cancelada,0,Camilo Castro,13,F,Dr. Andres Rodriguez,6,Dermatologia,1,Friday,Menor de edad
+493,50,10,2026-04-01,14:00,Cancelada,0,Sofia Torres,53,M,Dr. Valentina Morales,3,Cardiologia,4,Wednesday,Adulto
+494,258,9,2026-03-02,08:30,Atendida,120,Valentina Martinez,58,M,Dr. Santiago Torres,2,Pediatria,3,Monday,Adulto
+495,277,10,2026-01-01,17:30,Atendida,52,Miguel Torres,73,F,Dr. Valentina Morales,3,Cardiologia,1,Thursday,Adulto mayor
+496,23,14,2026-12-24,15:30,Atendida,107,Diana Rodriguez,50,M,Dr. Laura Rodriguez,4,Ginecologia,12,Thursday,Adulto
+497,405,8,2026-07-15,12:00,Atendida,37,Laura Rodriguez,65,F,Dr. Santiago Lopez,6,Dermatologia,7,Wednesday,Adulto mayor
+498,393,8,2026-04-30,08:30,Atendida,74,Andres Morales,83,M,Dr. Santiago Lopez,6,Dermatologia,4,Thursday,Adulto mayor
+499,132,7,2026-04-07,07:00,Atendida,20,Pedro Castro,60,F,Dr. Santiago Morales,1,Medicina General,4,Tuesday,Adulto mayor
+500,4,9,2026-07-12,17:00,Atendida,45,Diana Lopez,9,F,Dr. Santiago Torres,2,Pediatria,7,Sunday,Menor de edad
+501,186,7,2026-02-24,09:30,Atendida,37,Diana Garcia,72,F,Dr. Santiago Morales,1,Medicina General,2,Tuesday,Adulto mayor
+502,438,5,2026-10-02,13:30,Atendida,92,Ana Hernandez,45,F,Dr. Daniel Gomez,1,Medicina General,10,Friday,Adulto
+503,387,7,2026-04-15,13:30,Atendida,76,Sofia Martinez,10,F,Dr. Santiago Morales,1,Medicina General,4,Wednesday,Menor de edad
+504,248,9,2026-05-10,11:30,Cancelada,0,Andres Morales,31,F,Dr. Santiago Torres,2,Pediatria,5,Sunday,Adulto
+505,377,7,2026-03-12,17:00,Atendida,62,Jorge Castro,30,M,Dr. Santiago Morales,1,Medicina General,3,Thursday,Adulto
+506,359,13,2026-03-24,08:00,Atendida,105,Diana Garcia,4,F,Dr. Andres Lopez,3,Cardiologia,3,Tuesday,Menor de edad
+507,411,6,2026-10-09,16:00,Atendida,86,Maria Castro,87,M,Dr. Laura Lopez,2,Pediatria,10,Friday,Adulto mayor
+508,412,1,2026-02-16,09:30,No Asistio,0,Luis Garcia,85,F,Dr. Laura Gomez,6,Dermatologia,2,Monday,Adulto mayor
+509,46,7,2026-02-02,11:00,Atendida,82,Luis Hernandez,28,F,Dr. Santiago Morales,1,Medicina General,2,Monday,Adulto
+510,371,1,2026-07-16,13:30,Atendida,81,Andres Morales,63,M,Dr. Laura Gomez,6,Dermatologia,7,Thursday,Adulto mayor
+511,485,1,2026-03-31,17:30,Atendida,30,Andres Hernandez,48,M,Dr. Laura Gomez,6,Dermatologia,3,Tuesday,Adulto
+512,337,14,2026-09-23,11:00,Atendida,81,Paula Hernandez,10,F,Dr. Laura Rodriguez,4,Ginecologia,9,Wednesday,Menor de edad
+513,265,9,2026-12-24,10:00,Atendida,51,Valentina Rodriguez,57,F,Dr. Santiago Torres,2,Pediatria,12,Thursday,Adulto
+514,336,4,2026-01-01,09:00,No Asistio,0,Valentina Torres,55,F,Dr. Santiago Rodriguez,5,Ortopedia,1,Thursday,Adulto
+515,205,13,2026-06-30,17:30,Atendida,30,Maria Gomez,74,M,Dr. Andres Lopez,3,Cardiologia,6,Tuesday,Adulto mayor
+516,8,9,2026-12-27,08:00,Atendida,97,Pedro Ramirez,46,F,Dr. Santiago Torres,2,Pediatria,12,Sunday,Adulto
+517,287,14,2026-10-26,12:30,No Asistio,0,Jorge Morales,46,M,Dr. Laura Rodriguez,4,Ginecologia,10,Monday,Adulto
+518,116,5,2026-11-07,10:30,No Asistio,0,Andres Torres,42,M,Dr. Daniel Gomez,1,Medicina General,11,Saturday,Adulto
+519,3,10,2026-05-14,09:30,Atendida,76,Miguel Garcia,81,M,Dr. Valentina Morales,3,Cardiologia,5,Thursday,Adulto mayor
+520,258,2,2026-05-31,12:00,Cancelada,0,Valentina Martinez,58,M,Dr. Felipe Lopez,2,Pediatria,5,Sunday,Adulto
+521,449,5,2026-10-03,16:30,Atendida,53,Andres Morales,59,F,Dr. Daniel Gomez,1,Medicina General,10,Saturday,Adulto
+522,248,10,2026-05-05,12:30,Atendida,119,Andres Morales,31,F,Dr. Valentina Morales,3,Cardiologia,5,Tuesday,Adulto
+523,442,10,2026-01-15,14:00,Atendida,53,Valentina Ramirez,19,F,Dr. Valentina Morales,3,Cardiologia,1,Thursday,Adulto
+524,404,11,2026-04-23,17:00,Cancelada,0,Juan Hernandez,14,M,Dr. Carlos Martinez,6,Dermatologia,4,Thursday,Menor de edad
+525,490,7,2026-06-30,15:00,Atendida,38,Miguel Rodriguez,34,M,Dr. Santiago Morales,1,Medicina General,6,Tuesday,Adulto
+526,148,4,2026-02-17,13:30,Atendida,27,Valentina Morales,49,M,Dr. Santiago Rodriguez,5,Ortopedia,2,Tuesday,Adulto
+527,161,8,2026-07-01,10:30,Atendida,100,Laura Castro,7,M,Dr. Santiago Lopez,6,Dermatologia,7,Wednesday,Menor de edad
+528,477,11,2026-04-08,14:00,Atendida,35,Diana Torres,22,M,Dr. Carlos Martinez,6,Dermatologia,4,Wednesday,Adulto
+529,136,14,2026-04-16,10:00,Cancelada,0,Valentina Castro,58,F,Dr. Laura Rodriguez,4,Ginecologia,4,Thursday,Adulto
+530,317,14,2026-07-02,09:00,Atendida,15,Valentina Ramirez,13,M,Dr. Laura Rodriguez,4,Ginecologia,7,Thursday,Menor de edad
+531,490,11,2026-12-06,14:00,Cancelada,0,Miguel Rodriguez,34,M,Dr. Carlos Martinez,6,Dermatologia,12,Sunday,Adulto
+532,491,9,2026-01-22,14:30,Atendida,68,Laura Hernandez,28,M,Dr. Santiago Torres,2,Pediatria,1,Thursday,Adulto
+533,452,15,2026-10-22,11:30,Atendida,102,Laura Martinez,38,M,Dr. Laura Ramirez,3,Cardiologia,10,Thursday,Adulto
+534,262,15,2026-05-24,13:00,Cancelada,0,Juan Ramirez,61,M,Dr. Laura Ramirez,3,Cardiologia,5,Sunday,Adulto mayor
+535,28,3,2026-09-27,13:30,No Asistio,0,Paula Gomez,34,F,Dr. Andres Rodriguez,6,Dermatologia,9,Sunday,Adulto
+536,258,1,2026-06-27,13:00,Atendida,20,Valentina Martinez,58,M,Dr. Laura Gomez,6,Dermatologia,6,Saturday,Adulto
+537,266,12,2026-08-24,12:00,Atendida,31,Miguel Hernandez,2,F,Dr. Daniel Ramirez,3,Cardiologia,8,Monday,Menor de edad
+538,298,7,2026-02-21,12:30,Atendida,38,Valentina Martinez,33,M,Dr. Santiago Morales,1,Medicina General,2,Saturday,Adulto
+539,281,3,2026-05-15,10:30,Atendida,83,Paula Garcia,86,F,Dr. Andres Rodriguez,6,Dermatologia,5,Friday,Adulto mayor
+540,188,6,2026-04-05,14:30,Atendida,94,Laura Torres,63,F,Dr. Laura Lopez,2,Pediatria,4,Sunday,Adulto mayor
+541,191,13,2026-07-06,13:30,Atendida,78,Ana Torres,89,F,Dr. Andres Lopez,3,Cardiologia,7,Monday,Adulto mayor
+542,295,3,2026-12-18,10:00,Atendida,107,Laura Martinez,12,M,Dr. Andres Rodriguez,6,Dermatologia,12,Friday,Menor de edad
+543,285,4,2026-08-10,13:00,Atendida,99,Paula Garcia,26,M,Dr. Santiago Rodriguez,5,Ortopedia,8,Monday,Adulto
+544,243,3,2026-01-05,09:30,Atendida,119,Juan Lopez,67,M,Dr. Andres Rodriguez,6,Dermatologia,1,Monday,Adulto mayor
+545,323,14,2026-09-22,15:30,Cancelada,0,Valentina Castro,27,F,Dr. Laura Rodriguez,4,Ginecologia,9,Tuesday,Adulto
+546,129,5,2026-10-15,16:00,Atendida,93,Laura Torres,64,M,Dr. Daniel Gomez,1,Medicina General,10,Thursday,Adulto mayor
+547,31,3,2026-04-21,11:30,Cancelada,0,Pedro Ramirez,21,F,Dr. Andres Rodriguez,6,Dermatologia,4,Tuesday,Adulto
+548,231,2,2026-06-21,11:30,Atendida,76,Juan Rodriguez,30,F,Dr. Felipe Lopez,2,Pediatria,6,Sunday,Adulto
+549,415,15,2026-05-12,12:00,Atendida,49,Pedro Morales,11,M,Dr. Laura Ramirez,3,Cardiologia,5,Tuesday,Menor de edad
+550,348,14,2026-11-07,10:00,No Asistio,0,Valentina Rodriguez,12,M,Dr. Laura Rodriguez,4,Ginecologia,11,Saturday,Menor de edad
+551,182,5,2026-06-16,17:30,Cancelada,0,Paula Lopez,60,M,Dr. Daniel Gomez,1,Medicina General,6,Tuesday,Adulto mayor
+552,456,8,2026-02-10,13:30,Atendida,23,Jorge Hernandez,6,M,Dr. Santiago Lopez,6,Dermatologia,2,Tuesday,Menor de edad
+553,86,14,2026-11-24,12:30,Atendida,78,Luis Gomez,12,M,Dr. Laura Rodriguez,4,Ginecologia,11,Tuesday,Menor de edad
+554,435,7,2026-02-06,08:00,Atendida,45,Laura Castro,16,M,Dr. Santiago Morales,1,Medicina General,2,Friday,Menor de edad
+555,335,6,2026-05-30,11:30,Atendida,61,Andres Gomez,8,M,Dr. Laura Lopez,2,Pediatria,5,Saturday,Menor de edad
+556,442,13,2026-07-05,16:30,Atendida,28,Valentina Ramirez,19,F,Dr. Andres Lopez,3,Cardiologia,7,Sunday,Adulto
+557,12,14,2026-03-06,10:30,No Asistio,0,Andres Castro,29,M,Dr. Laura Rodriguez,4,Ginecologia,3,Friday,Adulto
+558,384,12,2026-02-10,10:00,Atendida,17,Maria Torres,14,F,Dr. Daniel Ramirez,3,Cardiologia,2,Tuesday,Menor de edad
+559,480,2,2026-08-31,15:00,Atendida,55,Maria Torres,47,F,Dr. Felipe Lopez,2,Pediatria,8,Monday,Adulto
+560,392,9,2026-02-12,08:30,Atendida,15,Pedro Hernandez,60,M,Dr. Santiago Torres,2,Pediatria,2,Thursday,Adulto mayor
+561,477,11,2026-07-19,11:00,Atendida,41,Diana Torres,22,M,Dr. Carlos Martinez,6,Dermatologia,7,Sunday,Adulto
+562,321,8,2026-03-06,09:00,Atendida,89,Juan Ramirez,32,F,Dr. Santiago Lopez,6,Dermatologia,3,Friday,Adulto
+563,441,6,2026-06-16,14:30,No Asistio,0,Ana Gomez,41,F,Dr. Laura Lopez,2,Pediatria,6,Tuesday,Adulto
+564,479,9,2026-05-20,15:30,Atendida,94,Diana Torres,36,F,Dr. Santiago Torres,2,Pediatria,5,Wednesday,Adulto
+565,91,9,2026-10-30,16:30,Atendida,86,Laura Martinez,70,F,Dr. Santiago Torres,2,Pediatria,10,Friday,Adulto mayor
+566,289,15,2026-08-11,15:30,No Asistio,0,Luis Gomez,73,F,Dr. Laura Ramirez,3,Cardiologia,8,Tuesday,Adulto mayor
+567,277,8,2026-04-27,08:30,Atendida,57,Miguel Torres,73,F,Dr. Santiago Lopez,6,Dermatologia,4,Monday,Adulto mayor
+568,80,5,2026-06-05,07:00,Atendida,102,Valentina Castro,39,F,Dr. Daniel Gomez,1,Medicina General,6,Friday,Adulto
+569,70,14,2026-06-26,11:30,Atendida,93,Diana Morales,6,F,Dr. Laura Rodriguez,4,Ginecologia,6,Friday,Menor de edad
+570,252,15,2026-09-02,11:00,Cancelada,0,Miguel Garcia,54,M,Dr. Laura Ramirez,3,Cardiologia,9,Wednesday,Adulto
+571,150,13,2026-11-02,10:00,Atendida,29,Valentina Torres,69,F,Dr. Andres Lopez,3,Cardiologia,11,Monday,Adulto mayor
+572,452,7,2026-10-15,13:30,Atendida,96,Laura Martinez,38,M,Dr. Santiago Morales,1,Medicina General,10,Thursday,Adulto
+573,331,12,2026-07-19,13:00,Atendida,59,Miguel Rodriguez,9,M,Dr. Daniel Ramirez,3,Cardiologia,7,Sunday,Menor de edad
+574,123,11,2026-09-22,16:30,Atendida,100,Miguel Hernandez,22,F,Dr. Carlos Martinez,6,Dermatologia,9,Tuesday,Adulto
+575,415,9,2026-05-18,13:00,Cancelada,0,Pedro Morales,11,M,Dr. Santiago Torres,2,Pediatria,5,Monday,Menor de edad
+576,70,3,2026-05-29,08:30,Atendida,39,Diana Morales,6,F,Dr. Andres Rodriguez,6,Dermatologia,5,Friday,Menor de edad
+577,319,12,2026-09-09,10:30,Atendida,11,Luis Lopez,16,M,Dr. Daniel Ramirez,3,Cardiologia,9,Wednesday,Menor de edad
+578,12,9,2026-04-06,08:30,Atendida,96,Andres Castro,29,M,Dr. Santiago Torres,2,Pediatria,4,Monday,Adulto
+579,373,8,2026-01-05,10:00,Atendida,68,Juan Lopez,39,F,Dr. Santiago Lopez,6,Dermatologia,1,Monday,Adulto
+580,176,4,2026-08-04,11:30,No Asistio,0,Jorge Ramirez,82,M,Dr. Santiago Rodriguez,5,Ortopedia,8,Tuesday,Adulto mayor
+581,357,8,2026-01-17,12:00,Cancelada,0,Camilo Garcia,74,F,Dr. Santiago Lopez,6,Dermatologia,1,Saturday,Adulto mayor
+582,29,3,2026-05-17,13:00,Atendida,28,Miguel Rodriguez,81,M,Dr. Andres Rodriguez,6,Dermatologia,5,Sunday,Adulto mayor
+583,459,4,2026-05-09,13:00,Atendida,103,Laura Rodriguez,75,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Saturday,Adulto mayor
+584,128,12,2026-07-17,14:00,Atendida,9,Paula Torres,81,F,Dr. Daniel Ramirez,3,Cardiologia,7,Friday,Adulto mayor
+585,236,4,2026-02-18,15:00,Atendida,92,Sofia Torres,43,M,Dr. Santiago Rodriguez,5,Ortopedia,2,Wednesday,Adulto
+586,480,5,2026-06-15,09:00,Atendida,75,Maria Torres,47,F,Dr. Daniel Gomez,1,Medicina General,6,Monday,Adulto
+587,63,9,2026-05-10,14:30,Atendida,118,Pedro Lopez,38,F,Dr. Santiago Torres,2,Pediatria,5,Sunday,Adulto
+588,443,1,2026-12-08,10:00,Atendida,60,Juan Garcia,61,F,Dr. Laura Gomez,6,Dermatologia,12,Tuesday,Adulto mayor
+589,8,6,2026-03-27,11:00,Atendida,36,Pedro Ramirez,46,F,Dr. Laura Lopez,2,Pediatria,3,Friday,Adulto
+590,497,1,2026-01-22,16:30,Atendida,24,Camilo Ramirez,66,F,Dr. Laura Gomez,6,Dermatologia,1,Thursday,Adulto mayor
+591,395,6,2026-02-15,10:00,Atendida,92,Maria Hernandez,57,M,Dr. Laura Lopez,2,Pediatria,2,Sunday,Adulto
+592,174,10,2026-11-17,07:00,Atendida,24,Maria Castro,83,M,Dr. Valentina Morales,3,Cardiologia,11,Tuesday,Adulto mayor
+593,275,12,2026-02-24,09:30,Atendida,76,Sofia Gomez,38,M,Dr. Daniel Ramirez,3,Cardiologia,2,Tuesday,Adulto
+594,331,13,2026-06-27,14:00,Atendida,53,Miguel Rodriguez,9,M,Dr. Andres Lopez,3,Cardiologia,6,Saturday,Menor de edad
+595,371,6,2026-03-10,11:00,Atendida,61,Andres Morales,63,M,Dr. Laura Lopez,2,Pediatria,3,Tuesday,Adulto mayor
+596,151,9,2026-10-05,14:00,Atendida,74,Paula Lopez,35,M,Dr. Santiago Torres,2,Pediatria,10,Monday,Adulto
+597,166,6,2026-08-28,11:00,Atendida,24,Diana Lopez,60,M,Dr. Laura Lopez,2,Pediatria,8,Friday,Adulto mayor
+598,152,8,2026-05-15,15:30,Atendida,104,Paula Gomez,50,M,Dr. Santiago Lopez,6,Dermatologia,5,Friday,Adulto
+599,260,11,2026-07-14,09:00,Atendida,51,Paula Ramirez,25,F,Dr. Carlos Martinez,6,Dermatologia,7,Tuesday,Adulto
+600,318,13,2026-05-03,12:00,Atendida,73,Miguel Ramirez,8,M,Dr. Andres Lopez,3,Cardiologia,5,Sunday,Menor de edad
+601,199,14,2026-04-08,15:30,Cancelada,0,Laura Morales,68,M,Dr. Laura Rodriguez,4,Ginecologia,4,Wednesday,Adulto mayor
+602,314,3,2026-05-25,12:30,Atendida,19,Valentina Hernandez,79,M,Dr. Andres Rodriguez,6,Dermatologia,5,Monday,Adulto mayor
+603,268,2,2026-12-04,08:00,Cancelada,0,Camilo Garcia,44,M,Dr. Felipe Lopez,2,Pediatria,12,Friday,Adulto
+604,92,3,2026-01-17,10:00,Atendida,17,Valentina Ramirez,75,F,Dr. Andres Rodriguez,6,Dermatologia,1,Saturday,Adulto mayor
+605,293,1,2026-11-25,13:30,Atendida,94,Andres Rodriguez,81,F,Dr. Laura Gomez,6,Dermatologia,11,Wednesday,Adulto mayor
+606,132,10,2026-01-26,12:00,Atendida,14,Pedro Castro,60,F,Dr. Valentina Morales,3,Cardiologia,1,Monday,Adulto mayor
+607,477,1,2026-04-17,17:30,No Asistio,0,Diana Torres,22,M,Dr. Laura Gomez,6,Dermatologia,4,Friday,Adulto
+608,41,14,2026-08-28,17:00,Atendida,100,Ana Lopez,9,M,Dr. Laura Rodriguez,4,Ginecologia,8,Friday,Menor de edad
+609,213,15,2026-07-08,07:30,Atendida,98,Camilo Castro,49,M,Dr. Laura Ramirez,3,Cardiologia,7,Wednesday,Adulto
+610,428,2,2026-06-05,08:00,No Asistio,0,Ana Castro,31,M,Dr. Felipe Lopez,2,Pediatria,6,Friday,Adulto
+611,52,2,2026-04-29,15:30,Atendida,72,Juan Torres,44,F,Dr. Felipe Lopez,2,Pediatria,4,Wednesday,Adulto
+612,128,11,2026-10-19,17:00,Atendida,76,Paula Torres,81,F,Dr. Carlos Martinez,6,Dermatologia,10,Monday,Adulto mayor
+613,383,7,2026-02-24,17:30,Atendida,94,Camilo Morales,59,M,Dr. Santiago Morales,1,Medicina General,2,Tuesday,Adulto
+614,219,11,2026-02-23,09:00,Atendida,69,Juan Torres,58,M,Dr. Carlos Martinez,6,Dermatologia,2,Monday,Adulto
+615,337,6,2026-03-22,15:30,No Asistio,0,Paula Hernandez,10,F,Dr. Laura Lopez,2,Pediatria,3,Sunday,Menor de edad
+616,162,15,2026-10-09,12:30,Atendida,86,Ana Rodriguez,84,F,Dr. Laura Ramirez,3,Cardiologia,10,Friday,Adulto mayor
+617,423,7,2026-06-15,16:00,Atendida,32,Andres Ramirez,80,F,Dr. Santiago Morales,1,Medicina General,6,Monday,Adulto mayor
+618,393,7,2026-10-09,11:30,No Asistio,0,Andres Morales,83,M,Dr. Santiago Morales,1,Medicina General,10,Friday,Adulto mayor
+619,492,8,2026-07-23,07:00,No Asistio,0,Laura Hernandez,26,F,Dr. Santiago Lopez,6,Dermatologia,7,Thursday,Adulto
+620,9,10,2026-09-23,09:30,Atendida,33,Andres Garcia,90,F,Dr. Valentina Morales,3,Cardiologia,9,Wednesday,Adulto mayor
+621,439,4,2026-06-11,07:30,No Asistio,0,Jorge Gomez,51,M,Dr. Santiago Rodriguez,5,Ortopedia,6,Thursday,Adulto
+622,285,9,2026-10-20,16:00,Atendida,63,Paula Garcia,26,M,Dr. Santiago Torres,2,Pediatria,10,Tuesday,Adulto
+623,80,6,2026-03-12,11:30,Cancelada,0,Valentina Castro,39,F,Dr. Laura Lopez,2,Pediatria,3,Thursday,Adulto
+624,120,4,2026-05-12,11:00,Atendida,77,Jorge Castro,1,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Tuesday,Menor de edad
+625,112,15,2026-02-09,12:30,Atendida,110,Juan Torres,1,F,Dr. Laura Ramirez,3,Cardiologia,2,Monday,Menor de edad
+626,354,15,2026-12-26,16:00,Atendida,43,Diana Castro,28,F,Dr. Laura Ramirez,3,Cardiologia,12,Saturday,Adulto
+627,375,1,2026-10-23,13:00,Cancelada,0,Sofia Rodriguez,1,M,Dr. Laura Gomez,6,Dermatologia,10,Friday,Menor de edad
+628,395,15,2026-06-21,12:30,Atendida,116,Maria Hernandez,57,M,Dr. Laura Ramirez,3,Cardiologia,6,Sunday,Adulto
+629,446,2,2026-04-27,17:00,Atendida,85,Valentina Martinez,71,M,Dr. Felipe Lopez,2,Pediatria,4,Monday,Adulto mayor
+630,28,7,2026-06-06,15:00,Atendida,77,Paula Gomez,34,F,Dr. Santiago Morales,1,Medicina General,6,Saturday,Adulto
+631,168,3,2026-09-15,10:00,Atendida,98,Camilo Martinez,40,F,Dr. Andres Rodriguez,6,Dermatologia,9,Tuesday,Adulto
+632,498,7,2026-08-17,16:00,Atendida,42,Maria Lopez,18,F,Dr. Santiago Morales,1,Medicina General,8,Monday,Adulto
+633,202,13,2026-03-17,09:30,Atendida,78,Laura Castro,17,M,Dr. Andres Lopez,3,Cardiologia,3,Tuesday,Menor de edad
+634,26,12,2026-10-08,13:30,Atendida,69,Andres Castro,35,M,Dr. Daniel Ramirez,3,Cardiologia,10,Thursday,Adulto
+635,397,7,2026-12-24,09:00,Atendida,30,Sofia Castro,10,M,Dr. Santiago Morales,1,Medicina General,12,Thursday,Menor de edad
+636,203,8,2026-11-30,16:00,Atendida,99,Juan Gomez,71,M,Dr. Santiago Lopez,6,Dermatologia,11,Monday,Adulto mayor
+637,127,9,2026-05-05,08:30,Cancelada,0,Juan Lopez,61,F,Dr. Santiago Torres,2,Pediatria,5,Tuesday,Adulto mayor
+638,351,6,2026-10-22,08:00,Atendida,59,Andres Rodriguez,53,M,Dr. Laura Lopez,2,Pediatria,10,Thursday,Adulto
+639,179,6,2026-04-08,12:30,Atendida,8,Diana Castro,62,M,Dr. Laura Lopez,2,Pediatria,4,Wednesday,Adulto mayor
+640,157,13,2026-03-28,12:30,Atendida,61,Pedro Gomez,34,M,Dr. Andres Lopez,3,Cardiologia,3,Saturday,Adulto
+641,474,1,2026-04-30,10:30,Atendida,98,Diana Martinez,70,M,Dr. Laura Gomez,6,Dermatologia,4,Thursday,Adulto mayor
+642,44,14,2026-02-27,07:00,No Asistio,0,Laura Gomez,30,F,Dr. Laura Rodriguez,4,Ginecologia,2,Friday,Adulto
+643,76,15,2026-05-28,07:30,Atendida,19,Diana Morales,13,F,Dr. Laura Ramirez,3,Cardiologia,5,Thursday,Menor de edad
+644,231,5,2026-08-30,07:30,Atendida,73,Juan Rodriguez,30,F,Dr. Daniel Gomez,1,Medicina General,8,Sunday,Adulto
+645,105,4,2026-10-07,15:30,Atendida,84,Luis Rodriguez,36,M,Dr. Santiago Rodriguez,5,Ortopedia,10,Wednesday,Adulto
+646,73,12,2026-12-22,17:00,Atendida,120,Ana Garcia,51,F,Dr. Daniel Ramirez,3,Cardiologia,12,Tuesday,Adulto
+647,270,11,2026-01-23,11:00,Atendida,30,Sofia Hernandez,70,F,Dr. Carlos Martinez,6,Dermatologia,1,Friday,Adulto mayor
+648,357,13,2026-11-13,11:00,Atendida,6,Camilo Garcia,74,F,Dr. Andres Lopez,3,Cardiologia,11,Friday,Adulto mayor
+649,199,2,2026-12-05,11:30,Cancelada,0,Laura Morales,68,M,Dr. Felipe Lopez,2,Pediatria,12,Saturday,Adulto mayor
+650,150,1,2026-11-29,13:00,No Asistio,0,Valentina Torres,69,F,Dr. Laura Gomez,6,Dermatologia,11,Sunday,Adulto mayor
+651,364,9,2026-02-20,12:30,Cancelada,0,Jorge Hernandez,44,F,Dr. Santiago Torres,2,Pediatria,2,Friday,Adulto
+652,46,9,2026-04-06,10:30,Atendida,96,Luis Hernandez,28,F,Dr. Santiago Torres,2,Pediatria,4,Monday,Adulto
+653,21,1,2026-05-07,15:30,Atendida,55,Maria Gomez,15,F,Dr. Laura Gomez,6,Dermatologia,5,Thursday,Menor de edad
+654,81,12,2026-01-10,12:30,Atendida,43,Andres Castro,39,F,Dr. Daniel Ramirez,3,Cardiologia,1,Saturday,Adulto
+655,257,4,2026-05-22,07:30,Cancelada,0,Luis Garcia,76,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Friday,Adulto mayor
+656,418,15,2026-01-16,15:30,Atendida,48,Andres Torres,66,M,Dr. Laura Ramirez,3,Cardiologia,1,Friday,Adulto mayor
+657,202,15,2026-12-03,09:00,Atendida,71,Laura Castro,17,M,Dr. Laura Ramirez,3,Cardiologia,12,Thursday,Menor de edad
+658,314,11,2026-11-17,17:00,Atendida,78,Valentina Hernandez,79,M,Dr. Carlos Martinez,6,Dermatologia,11,Tuesday,Adulto mayor
+659,219,3,2026-06-09,16:30,Atendida,21,Juan Torres,58,M,Dr. Andres Rodriguez,6,Dermatologia,6,Tuesday,Adulto
+660,335,4,2026-03-12,16:00,Cancelada,0,Andres Gomez,8,M,Dr. Santiago Rodriguez,5,Ortopedia,3,Thursday,Menor de edad
+661,353,5,2026-12-28,15:00,Atendida,103,Diana Garcia,46,F,Dr. Daniel Gomez,1,Medicina General,12,Monday,Adulto
+662,336,3,2026-10-17,09:30,Atendida,73,Valentina Torres,55,F,Dr. Andres Rodriguez,6,Dermatologia,10,Saturday,Adulto
+663,61,12,2026-04-05,12:00,Atendida,102,Jorge Garcia,59,M,Dr. Daniel Ramirez,3,Cardiologia,4,Sunday,Adulto
+664,451,6,2026-07-31,13:30,Atendida,110,Andres Castro,74,F,Dr. Laura Lopez,2,Pediatria,7,Friday,Adulto mayor
+665,327,15,2026-05-21,09:00,Atendida,28,Camilo Martinez,15,F,Dr. Laura Ramirez,3,Cardiologia,5,Thursday,Menor de edad
+666,391,1,2026-11-10,16:30,Atendida,83,Diana Martinez,84,F,Dr. Laura Gomez,6,Dermatologia,11,Tuesday,Adulto mayor
+667,306,4,2026-04-29,10:00,Atendida,93,Paula Gomez,80,M,Dr. Santiago Rodriguez,5,Ortopedia,4,Wednesday,Adulto mayor
+668,245,13,2026-03-10,15:30,Atendida,52,Camilo Gomez,27,M,Dr. Andres Lopez,3,Cardiologia,3,Tuesday,Adulto
+669,437,3,2026-07-18,14:30,Atendida,29,Miguel Martinez,56,F,Dr. Andres Rodriguez,6,Dermatologia,7,Saturday,Adulto
+670,17,4,2026-07-29,07:30,No Asistio,0,Pedro Garcia,18,F,Dr. Santiago Rodriguez,5,Ortopedia,7,Wednesday,Adulto
+671,381,4,2026-12-10,10:00,Atendida,61,Laura Torres,38,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Thursday,Adulto
+672,316,14,2026-09-08,12:30,Cancelada,0,Ana Hernandez,57,F,Dr. Laura Rodriguez,4,Ginecologia,9,Tuesday,Adulto
+673,208,7,2026-01-22,16:30,Atendida,55,Maria Rodriguez,52,M,Dr. Santiago Morales,1,Medicina General,1,Thursday,Adulto
+674,481,10,2026-10-20,16:00,Atendida,62,Juan Martinez,78,M,Dr. Valentina Morales,3,Cardiologia,10,Tuesday,Adulto mayor
+675,424,8,2026-01-22,10:30,No Asistio,0,Diana Torres,20,F,Dr. Santiago Lopez,6,Dermatologia,1,Thursday,Adulto
+676,286,1,2026-07-18,15:00,Atendida,61,Valentina Hernandez,14,F,Dr. Laura Gomez,6,Dermatologia,7,Saturday,Menor de edad
+677,453,7,2026-06-05,11:30,Atendida,42,Juan Morales,46,F,Dr. Santiago Morales,1,Medicina General,6,Friday,Adulto
+678,471,10,2026-01-28,15:00,Atendida,87,Pedro Hernandez,89,M,Dr. Valentina Morales,3,Cardiologia,1,Wednesday,Adulto mayor
+679,47,8,2026-09-14,08:00,Cancelada,0,Laura Morales,74,M,Dr. Santiago Lopez,6,Dermatologia,9,Monday,Adulto mayor
+680,357,15,2026-10-07,09:30,Atendida,62,Camilo Garcia,74,F,Dr. Laura Ramirez,3,Cardiologia,10,Wednesday,Adulto mayor
+681,92,1,2026-08-21,16:00,Cancelada,0,Valentina Ramirez,75,F,Dr. Laura Gomez,6,Dermatologia,8,Friday,Adulto mayor
+682,129,2,2026-06-15,17:00,Atendida,20,Laura Torres,64,M,Dr. Felipe Lopez,2,Pediatria,6,Monday,Adulto mayor
+683,59,2,2026-12-28,14:30,Atendida,95,Paula Hernandez,28,M,Dr. Felipe Lopez,2,Pediatria,12,Monday,Adulto
+684,373,7,2026-09-19,16:00,Atendida,53,Juan Lopez,39,F,Dr. Santiago Morales,1,Medicina General,9,Saturday,Adulto
+685,394,1,2026-03-29,12:00,Atendida,23,Valentina Ramirez,20,M,Dr. Laura Gomez,6,Dermatologia,3,Sunday,Adulto
+686,394,3,2026-12-31,07:30,Atendida,98,Valentina Ramirez,20,M,Dr. Andres Rodriguez,6,Dermatologia,12,Thursday,Adulto
+687,493,13,2026-08-17,11:00,Atendida,21,Pedro Rodriguez,58,F,Dr. Andres Lopez,3,Cardiologia,8,Monday,Adulto
+688,2,4,2026-11-15,11:00,Atendida,114,Miguel Rodriguez,49,F,Dr. Santiago Rodriguez,5,Ortopedia,11,Sunday,Adulto
+689,279,8,2026-01-03,16:30,Atendida,80,Diana Lopez,64,F,Dr. Santiago Lopez,6,Dermatologia,1,Saturday,Adulto mayor
+690,244,11,2026-08-21,13:30,Atendida,81,Diana Hernandez,81,M,Dr. Carlos Martinez,6,Dermatologia,8,Friday,Adulto mayor
+691,126,1,2026-10-08,11:00,Atendida,23,Ana Lopez,19,F,Dr. Laura Gomez,6,Dermatologia,10,Thursday,Adulto
+692,335,1,2026-06-28,07:00,Cancelada,0,Andres Gomez,8,M,Dr. Laura Gomez,6,Dermatologia,6,Sunday,Menor de edad
+693,296,11,2026-11-05,11:30,No Asistio,0,Sofia Torres,23,F,Dr. Carlos Martinez,6,Dermatologia,11,Thursday,Adulto
+694,56,1,2026-08-02,09:00,Atendida,83,Camilo Castro,13,F,Dr. Laura Gomez,6,Dermatologia,8,Sunday,Menor de edad
+695,355,11,2026-12-25,16:00,No Asistio,0,Andres Hernandez,29,F,Dr. Carlos Martinez,6,Dermatologia,12,Friday,Adulto
+696,297,12,2026-07-04,07:00,Cancelada,0,Pedro Castro,47,M,Dr. Daniel Ramirez,3,Cardiologia,7,Saturday,Adulto
+697,189,6,2026-07-14,08:30,Cancelada,0,Laura Hernandez,83,M,Dr. Laura Lopez,2,Pediatria,7,Tuesday,Adulto mayor
+698,150,2,2026-08-30,09:00,Atendida,40,Valentina Torres,69,F,Dr. Felipe Lopez,2,Pediatria,8,Sunday,Adulto mayor
+699,270,6,2026-07-31,15:00,Atendida,83,Sofia Hernandez,70,F,Dr. Laura Lopez,2,Pediatria,7,Friday,Adulto mayor
+700,56,1,2026-10-20,17:00,Atendida,93,Camilo Castro,13,F,Dr. Laura Gomez,6,Dermatologia,10,Tuesday,Menor de edad
+701,479,10,2026-12-28,11:30,Atendida,45,Diana Torres,36,F,Dr. Valentina Morales,3,Cardiologia,12,Monday,Adulto
+702,270,5,2026-10-22,16:30,No Asistio,0,Sofia Hernandez,70,F,Dr. Daniel Gomez,1,Medicina General,10,Thursday,Adulto mayor
+703,289,10,2026-09-12,15:30,Atendida,28,Luis Gomez,73,F,Dr. Valentina Morales,3,Cardiologia,9,Saturday,Adulto mayor
+704,313,15,2026-04-30,11:00,Atendida,8,Diana Martinez,54,F,Dr. Laura Ramirez,3,Cardiologia,4,Thursday,Adulto
+705,321,8,2026-03-02,10:30,Atendida,47,Juan Ramirez,32,F,Dr. Santiago Lopez,6,Dermatologia,3,Monday,Adulto
+706,287,6,2026-11-23,10:00,Atendida,93,Jorge Morales,46,M,Dr. Laura Lopez,2,Pediatria,11,Monday,Adulto
+707,131,5,2026-02-04,11:30,Atendida,46,Camilo Rodriguez,55,F,Dr. Daniel Gomez,1,Medicina General,2,Wednesday,Adulto
+708,4,13,2026-02-28,17:30,Atendida,97,Diana Lopez,9,F,Dr. Andres Lopez,3,Cardiologia,2,Saturday,Menor de edad
+709,316,10,2026-01-15,09:00,Atendida,48,Ana Hernandez,57,F,Dr. Valentina Morales,3,Cardiologia,1,Thursday,Adulto
+710,345,15,2026-09-03,14:00,Atendida,66,Laura Rodriguez,41,M,Dr. Laura Ramirez,3,Cardiologia,9,Thursday,Adulto
+711,322,3,2026-08-24,15:30,Atendida,109,Camilo Morales,27,F,Dr. Andres Rodriguez,6,Dermatologia,8,Monday,Adulto
+712,476,7,2026-01-29,15:30,Atendida,91,Andres Garcia,40,M,Dr. Santiago Morales,1,Medicina General,1,Thursday,Adulto
+713,285,6,2026-10-02,07:00,Atendida,47,Paula Garcia,26,M,Dr. Laura Lopez,2,Pediatria,10,Friday,Adulto
+714,470,13,2026-07-01,08:00,Atendida,8,Jorge Hernandez,50,M,Dr. Andres Lopez,3,Cardiologia,7,Wednesday,Adulto
+715,193,6,2026-11-17,15:00,Atendida,54,Miguel Castro,45,M,Dr. Laura Lopez,2,Pediatria,11,Tuesday,Adulto
+716,305,3,2026-03-01,11:30,Atendida,39,Valentina Ramirez,14,F,Dr. Andres Rodriguez,6,Dermatologia,3,Sunday,Menor de edad
+717,45,7,2026-09-12,10:30,Atendida,43,Juan Ramirez,10,F,Dr. Santiago Morales,1,Medicina General,9,Saturday,Menor de edad
+718,269,4,2026-06-04,09:00,Atendida,9,Andres Rodriguez,43,M,Dr. Santiago Rodriguez,5,Ortopedia,6,Thursday,Adulto
+719,104,13,2026-02-17,14:00,Cancelada,0,Andres Lopez,52,M,Dr. Andres Lopez,3,Cardiologia,2,Tuesday,Adulto
+720,257,15,2026-03-20,10:30,No Asistio,0,Luis Garcia,76,M,Dr. Laura Ramirez,3,Cardiologia,3,Friday,Adulto mayor
+721,448,12,2026-09-26,11:30,Atendida,116,Maria Gomez,31,M,Dr. Daniel Ramirez,3,Cardiologia,9,Saturday,Adulto
+722,421,2,2026-09-22,17:00,Atendida,9,Ana Martinez,20,F,Dr. Felipe Lopez,2,Pediatria,9,Tuesday,Adulto
+723,199,8,2026-09-25,08:00,Atendida,10,Laura Morales,68,M,Dr. Santiago Lopez,6,Dermatologia,9,Friday,Adulto mayor
+724,435,11,2026-11-01,08:30,Atendida,10,Laura Castro,16,M,Dr. Carlos Martinez,6,Dermatologia,11,Sunday,Menor de edad
+725,267,2,2026-12-04,11:00,Atendida,44,Jorge Martinez,10,M,Dr. Felipe Lopez,2,Pediatria,12,Friday,Menor de edad
+726,457,11,2026-04-18,12:00,Atendida,40,Sofia Garcia,3,M,Dr. Carlos Martinez,6,Dermatologia,4,Saturday,Menor de edad
+727,164,9,2026-08-14,17:00,Atendida,25,Valentina Gomez,80,F,Dr. Santiago Torres,2,Pediatria,8,Friday,Adulto mayor
+728,59,5,2026-01-08,16:00,Atendida,49,Paula Hernandez,28,M,Dr. Daniel Gomez,1,Medicina General,1,Thursday,Adulto
+729,164,9,2026-05-19,09:30,Atendida,26,Valentina Gomez,80,F,Dr. Santiago Torres,2,Pediatria,5,Tuesday,Adulto mayor
+730,160,2,2026-11-10,12:30,Atendida,8,Luis Rodriguez,61,F,Dr. Felipe Lopez,2,Pediatria,11,Tuesday,Adulto mayor
+731,463,8,2026-12-12,07:00,Atendida,16,Camilo Martinez,9,M,Dr. Santiago Lopez,6,Dermatologia,12,Saturday,Menor de edad
+732,201,7,2026-04-02,16:30,Atendida,44,Sofia Martinez,39,F,Dr. Santiago Morales,1,Medicina General,4,Thursday,Adulto
+733,419,6,2026-04-12,17:00,No Asistio,0,Juan Ramirez,40,F,Dr. Laura Lopez,2,Pediatria,4,Sunday,Adulto
+734,392,13,2026-08-27,16:00,Atendida,107,Pedro Hernandez,60,M,Dr. Andres Lopez,3,Cardiologia,8,Thursday,Adulto mayor
+735,358,15,2026-08-28,08:30,Atendida,87,Camilo Torres,72,F,Dr. Laura Ramirez,3,Cardiologia,8,Friday,Adulto mayor
+736,393,12,2026-08-27,14:00,No Asistio,0,Andres Morales,83,M,Dr. Daniel Ramirez,3,Cardiologia,8,Thursday,Adulto mayor
+737,441,3,2026-11-12,11:30,Atendida,94,Ana Gomez,41,F,Dr. Andres Rodriguez,6,Dermatologia,11,Thursday,Adulto
+738,341,15,2026-06-19,12:30,Atendida,13,Paula Castro,78,M,Dr. Laura Ramirez,3,Cardiologia,6,Friday,Adulto mayor
+739,58,8,2026-06-29,14:30,Cancelada,0,Camilo Lopez,22,M,Dr. Santiago Lopez,6,Dermatologia,6,Monday,Adulto
+740,394,5,2026-06-28,16:00,Atendida,56,Valentina Ramirez,20,M,Dr. Daniel Gomez,1,Medicina General,6,Sunday,Adulto
+741,366,14,2026-02-24,12:00,Cancelada,0,Juan Martinez,21,F,Dr. Laura Rodriguez,4,Ginecologia,2,Tuesday,Adulto
+742,237,9,2026-07-25,16:30,Atendida,36,Andres Rodriguez,21,M,Dr. Santiago Torres,2,Pediatria,7,Saturday,Adulto
+743,82,9,2026-09-04,13:00,Atendida,109,Pedro Garcia,15,F,Dr. Santiago Torres,2,Pediatria,9,Friday,Menor de edad
+744,303,12,2026-08-09,13:30,Atendida,35,Miguel Rodriguez,59,M,Dr. Daniel Ramirez,3,Cardiologia,8,Sunday,Adulto
+745,340,3,2026-12-09,08:30,Atendida,81,Jorge Morales,68,M,Dr. Andres Rodriguez,6,Dermatologia,12,Wednesday,Adulto mayor
+746,167,8,2026-10-12,08:30,Atendida,56,Camilo Ramirez,22,F,Dr. Santiago Lopez,6,Dermatologia,10,Monday,Adulto
+747,307,2,2026-02-25,17:30,Atendida,87,Diana Lopez,83,F,Dr. Felipe Lopez,2,Pediatria,2,Wednesday,Adulto mayor
+748,32,11,2026-02-16,10:00,Cancelada,0,Diana Ramirez,63,F,Dr. Carlos Martinez,6,Dermatologia,2,Monday,Adulto mayor
+749,387,15,2026-11-22,07:00,Atendida,62,Sofia Martinez,10,F,Dr. Laura Ramirez,3,Cardiologia,11,Sunday,Menor de edad
+750,150,9,2026-07-19,16:30,Atendida,92,Valentina Torres,69,F,Dr. Santiago Torres,2,Pediatria,7,Sunday,Adulto mayor
+751,163,15,2026-06-03,16:30,No Asistio,0,Camilo Gomez,32,F,Dr. Laura Ramirez,3,Cardiologia,6,Wednesday,Adulto
+752,223,15,2026-06-26,08:00,Atendida,70,Jorge Rodriguez,70,F,Dr. Laura Ramirez,3,Cardiologia,6,Friday,Adulto mayor
+753,434,7,2026-03-07,11:00,Atendida,75,Valentina Ramirez,71,F,Dr. Santiago Morales,1,Medicina General,3,Saturday,Adulto mayor
+754,1,1,2026-12-27,15:30,Atendida,41,Diana Garcia,6,M,Dr. Laura Gomez,6,Dermatologia,12,Sunday,Menor de edad
+755,16,14,2026-05-01,13:30,Atendida,96,Ana Hernandez,51,M,Dr. Laura Rodriguez,4,Ginecologia,5,Friday,Adulto
+756,208,7,2026-07-15,13:00,Atendida,65,Maria Rodriguez,52,M,Dr. Santiago Morales,1,Medicina General,7,Wednesday,Adulto
+757,97,3,2026-10-12,13:30,Cancelada,0,Ana Martinez,23,M,Dr. Andres Rodriguez,6,Dermatologia,10,Monday,Adulto
+758,148,3,2026-12-10,09:00,Atendida,87,Valentina Morales,49,M,Dr. Andres Rodriguez,6,Dermatologia,12,Thursday,Adulto
+759,74,1,2026-09-07,17:30,No Asistio,0,Andres Garcia,59,M,Dr. Laura Gomez,6,Dermatologia,9,Monday,Adulto
+760,44,3,2026-03-12,17:30,Cancelada,0,Laura Gomez,30,F,Dr. Andres Rodriguez,6,Dermatologia,3,Thursday,Adulto
+761,404,15,2026-12-23,16:30,Atendida,63,Juan Hernandez,14,M,Dr. Laura Ramirez,3,Cardiologia,12,Wednesday,Menor de edad
+762,218,9,2026-10-10,14:30,Atendida,28,Pedro Castro,10,F,Dr. Santiago Torres,2,Pediatria,10,Saturday,Menor de edad
+763,310,7,2026-01-04,16:30,Cancelada,0,Juan Gomez,39,M,Dr. Santiago Morales,1,Medicina General,1,Sunday,Adulto
+764,365,4,2026-09-14,11:30,No Asistio,0,Sofia Garcia,42,F,Dr. Santiago Rodriguez,5,Ortopedia,9,Monday,Adulto
+765,188,10,2026-01-18,07:30,Atendida,19,Laura Torres,63,F,Dr. Valentina Morales,3,Cardiologia,1,Sunday,Adulto mayor
+766,247,10,2026-12-20,08:00,Atendida,72,Laura Hernandez,16,F,Dr. Valentina Morales,3,Cardiologia,12,Sunday,Menor de edad
+767,385,14,2026-05-24,14:00,Atendida,83,Jorge Morales,52,F,Dr. Laura Rodriguez,4,Ginecologia,5,Sunday,Adulto
+768,126,2,2026-08-30,17:00,Atendida,74,Ana Lopez,19,F,Dr. Felipe Lopez,2,Pediatria,8,Sunday,Adulto
+769,297,13,2026-06-09,16:00,No Asistio,0,Pedro Castro,47,M,Dr. Andres Lopez,3,Cardiologia,6,Tuesday,Adulto
+770,399,9,2026-01-06,14:30,Atendida,65,Sofia Garcia,10,F,Dr. Santiago Torres,2,Pediatria,1,Tuesday,Menor de edad
+771,376,10,2026-06-19,13:30,No Asistio,0,Laura Torres,23,F,Dr. Valentina Morales,3,Cardiologia,6,Friday,Adulto
+772,151,13,2026-05-29,09:00,Atendida,81,Paula Lopez,35,M,Dr. Andres Lopez,3,Cardiologia,5,Friday,Adulto
+773,156,12,2026-10-16,11:00,Atendida,79,Maria Torres,18,M,Dr. Daniel Ramirez,3,Cardiologia,10,Friday,Adulto
+774,294,3,2026-01-27,17:30,Cancelada,0,Luis Hernandez,5,M,Dr. Andres Rodriguez,6,Dermatologia,1,Tuesday,Menor de edad
+775,14,10,2026-05-27,14:00,Atendida,14,Camilo Ramirez,52,M,Dr. Valentina Morales,3,Cardiologia,5,Wednesday,Adulto
+776,402,14,2026-05-23,11:00,Atendida,40,Paula Morales,84,F,Dr. Laura Rodriguez,4,Ginecologia,5,Saturday,Adulto mayor
+777,132,14,2026-01-08,08:00,No Asistio,0,Pedro Castro,60,F,Dr. Laura Rodriguez,4,Ginecologia,1,Thursday,Adulto mayor
+778,78,12,2026-12-04,14:30,Cancelada,0,Pedro Ramirez,9,F,Dr. Daniel Ramirez,3,Cardiologia,12,Friday,Menor de edad
+779,401,5,2026-12-25,10:30,Atendida,72,Paula Morales,71,F,Dr. Daniel Gomez,1,Medicina General,12,Friday,Adulto mayor
+780,17,14,2026-06-25,08:00,Atendida,110,Pedro Garcia,18,F,Dr. Laura Rodriguez,4,Ginecologia,6,Thursday,Adulto
+781,429,3,2026-09-11,13:30,Atendida,61,Camilo Hernandez,25,M,Dr. Andres Rodriguez,6,Dermatologia,9,Friday,Adulto
+782,327,12,2026-03-27,10:30,Atendida,38,Camilo Martinez,15,F,Dr. Daniel Ramirez,3,Cardiologia,3,Friday,Menor de edad
+783,420,13,2026-03-01,07:00,Atendida,65,Ana Ramirez,63,F,Dr. Andres Lopez,3,Cardiologia,3,Sunday,Adulto mayor
+784,244,5,2026-09-30,10:30,Atendida,54,Diana Hernandez,81,M,Dr. Daniel Gomez,1,Medicina General,9,Wednesday,Adulto mayor
+785,135,8,2026-03-16,15:30,Atendida,107,Camilo Hernandez,79,M,Dr. Santiago Lopez,6,Dermatologia,3,Monday,Adulto mayor
+786,196,8,2026-12-14,12:00,Atendida,73,Luis Lopez,16,F,Dr. Santiago Lopez,6,Dermatologia,12,Monday,Menor de edad
+787,182,11,2026-08-10,16:30,Atendida,39,Paula Lopez,60,M,Dr. Carlos Martinez,6,Dermatologia,8,Monday,Adulto mayor
+788,51,13,2026-05-11,17:30,Atendida,91,Valentina Gomez,87,F,Dr. Andres Lopez,3,Cardiologia,5,Monday,Adulto mayor
+789,124,12,2026-12-11,16:00,Atendida,91,Luis Castro,85,M,Dr. Daniel Ramirez,3,Cardiologia,12,Friday,Adulto mayor
+790,93,12,2026-06-10,15:00,Atendida,111,Jorge Martinez,6,M,Dr. Daniel Ramirez,3,Cardiologia,6,Wednesday,Menor de edad
+791,7,2,2026-07-30,08:00,Atendida,49,Luis Hernandez,82,M,Dr. Felipe Lopez,2,Pediatria,7,Thursday,Adulto mayor
+792,372,4,2026-05-26,11:00,Atendida,84,Juan Lopez,51,F,Dr. Santiago Rodriguez,5,Ortopedia,5,Tuesday,Adulto
+793,30,2,2026-11-01,17:00,No Asistio,0,Valentina Castro,78,F,Dr. Felipe Lopez,2,Pediatria,11,Sunday,Adulto mayor
+794,63,11,2026-12-29,08:00,Cancelada,0,Pedro Lopez,38,F,Dr. Carlos Martinez,6,Dermatologia,12,Tuesday,Adulto
+795,193,3,2026-12-03,17:00,Cancelada,0,Miguel Castro,45,M,Dr. Andres Rodriguez,6,Dermatologia,12,Thursday,Adulto
+796,95,12,2026-05-10,11:30,Atendida,14,Andres Lopez,86,F,Dr. Daniel Ramirez,3,Cardiologia,5,Sunday,Adulto mayor
+797,233,11,2026-05-22,13:30,Atendida,104,Camilo Martinez,61,M,Dr. Carlos Martinez,6,Dermatologia,5,Friday,Adulto mayor
+798,142,2,2026-02-01,13:30,Atendida,12,Miguel Rodriguez,18,F,Dr. Felipe Lopez,2,Pediatria,2,Sunday,Adulto
+799,490,5,2026-05-16,09:30,Atendida,30,Miguel Rodriguez,34,M,Dr. Daniel Gomez,1,Medicina General,5,Saturday,Adulto
+800,202,10,2026-04-02,17:30,Atendida,74,Laura Castro,17,M,Dr. Valentina Morales,3,Cardiologia,4,Thursday,Menor de edad
+801,221,13,2026-04-22,16:00,No Asistio,0,Laura Garcia,90,M,Dr. Andres Lopez,3,Cardiologia,4,Wednesday,Adulto mayor
+802,133,12,2026-02-22,07:00,Atendida,98,Miguel Lopez,16,M,Dr. Daniel Ramirez,3,Cardiologia,2,Sunday,Menor de edad
+803,398,5,2026-08-17,07:30,Atendida,86,Paula Hernandez,5,F,Dr. Daniel Gomez,1,Medicina General,8,Monday,Menor de edad
+804,478,1,2026-01-20,17:30,Atendida,94,Sofia Hernandez,6,M,Dr. Laura Gomez,6,Dermatologia,1,Tuesday,Menor de edad
+805,464,6,2026-07-20,16:00,Atendida,103,Juan Garcia,26,F,Dr. Laura Lopez,2,Pediatria,7,Monday,Adulto
+806,245,8,2026-08-12,13:00,Atendida,5,Camilo Gomez,27,M,Dr. Santiago Lopez,6,Dermatologia,8,Wednesday,Adulto
+807,489,7,2026-12-19,14:00,Atendida,50,Juan Martinez,64,M,Dr. Santiago Morales,1,Medicina General,12,Saturday,Adulto mayor
+808,350,6,2026-06-05,13:00,Atendida,87,Diana Castro,72,M,Dr. Laura Lopez,2,Pediatria,6,Friday,Adulto mayor
+809,188,2,2026-10-01,12:00,Cancelada,0,Laura Torres,63,F,Dr. Felipe Lopez,2,Pediatria,10,Thursday,Adulto mayor
+810,393,13,2026-05-29,17:00,Atendida,10,Andres Morales,83,M,Dr. Andres Lopez,3,Cardiologia,5,Friday,Adulto mayor
+811,339,7,2026-04-08,11:30,Cancelada,0,Pedro Garcia,80,M,Dr. Santiago Morales,1,Medicina General,4,Wednesday,Adulto mayor
+812,353,11,2026-07-03,14:00,Cancelada,0,Diana Garcia,46,F,Dr. Carlos Martinez,6,Dermatologia,7,Friday,Adulto
+813,377,8,2026-04-08,09:00,Atendida,97,Jorge Castro,30,M,Dr. Santiago Lopez,6,Dermatologia,4,Wednesday,Adulto
+814,123,10,2026-09-08,13:00,Cancelada,0,Miguel Hernandez,22,F,Dr. Valentina Morales,3,Cardiologia,9,Tuesday,Adulto
+815,158,11,2026-09-13,15:30,No Asistio,0,Sofia Lopez,59,M,Dr. Carlos Martinez,6,Dermatologia,9,Sunday,Adulto
+816,19,1,2026-06-23,07:30,Cancelada,0,Laura Morales,55,M,Dr. Laura Gomez,6,Dermatologia,6,Tuesday,Adulto
+817,208,1,2026-03-02,10:30,No Asistio,0,Maria Rodriguez,52,M,Dr. Laura Gomez,6,Dermatologia,3,Monday,Adulto
+818,448,14,2026-10-02,09:00,No Asistio,0,Maria Gomez,31,M,Dr. Laura Rodriguez,4,Ginecologia,10,Friday,Adulto
+819,377,1,2026-03-14,14:00,Atendida,84,Jorge Castro,30,M,Dr. Laura Gomez,6,Dermatologia,3,Saturday,Adulto
+820,125,1,2026-12-26,17:00,Atendida,85,Maria Lopez,87,M,Dr. Laura Gomez,6,Dermatologia,12,Saturday,Adulto mayor
+821,464,1,2026-06-07,08:30,Atendida,111,Juan Garcia,26,F,Dr. Laura Gomez,6,Dermatologia,6,Sunday,Adulto
+822,33,10,2026-02-24,08:30,Atendida,83,Maria Ramirez,40,F,Dr. Valentina Morales,3,Cardiologia,2,Tuesday,Adulto
+823,33,4,2026-04-14,13:30,Cancelada,0,Maria Ramirez,40,F,Dr. Santiago Rodriguez,5,Ortopedia,4,Tuesday,Adulto
+824,348,12,2026-07-25,12:00,No Asistio,0,Valentina Rodriguez,12,M,Dr. Daniel Ramirez,3,Cardiologia,7,Saturday,Menor de edad
+825,280,10,2026-03-12,12:00,Cancelada,0,Ana Hernandez,82,M,Dr. Valentina Morales,3,Cardiologia,3,Thursday,Adulto mayor
+826,89,10,2026-06-21,08:00,Atendida,101,Pedro Hernandez,71,M,Dr. Valentina Morales,3,Cardiologia,6,Sunday,Adulto mayor
+827,87,7,2026-12-23,12:00,Atendida,79,Valentina Garcia,6,F,Dr. Santiago Morales,1,Medicina General,12,Wednesday,Menor de edad
+828,69,1,2026-02-21,17:30,Cancelada,0,Jorge Rodriguez,73,F,Dr. Laura Gomez,6,Dermatologia,2,Saturday,Adulto mayor
+829,451,1,2026-09-07,08:00,Atendida,16,Andres Castro,74,F,Dr. Laura Gomez,6,Dermatologia,9,Monday,Adulto mayor
+830,334,12,2026-10-31,11:30,Atendida,106,Laura Castro,39,M,Dr. Daniel Ramirez,3,Cardiologia,10,Saturday,Adulto
+831,244,13,2026-12-21,09:00,Atendida,39,Diana Hernandez,81,M,Dr. Andres Lopez,3,Cardiologia,12,Monday,Adulto mayor
+832,231,9,2026-07-30,10:00,Atendida,9,Juan Rodriguez,30,F,Dr. Santiago Torres,2,Pediatria,7,Thursday,Adulto
+833,93,10,2026-09-13,16:00,Atendida,105,Jorge Martinez,6,M,Dr. Valentina Morales,3,Cardiologia,9,Sunday,Menor de edad
+834,179,5,2026-08-03,07:00,Atendida,72,Diana Castro,62,M,Dr. Daniel Gomez,1,Medicina General,8,Monday,Adulto mayor
+835,317,2,2026-07-05,15:00,Atendida,85,Valentina Ramirez,13,M,Dr. Felipe Lopez,2,Pediatria,7,Sunday,Menor de edad
+836,107,11,2026-05-22,07:00,Atendida,24,Juan Rodriguez,34,F,Dr. Carlos Martinez,6,Dermatologia,5,Friday,Adulto
+837,433,11,2026-08-31,14:00,Atendida,10,Valentina Garcia,7,M,Dr. Carlos Martinez,6,Dermatologia,8,Monday,Menor de edad
+838,331,1,2026-07-06,11:00,Atendida,47,Miguel Rodriguez,9,M,Dr. Laura Gomez,6,Dermatologia,7,Monday,Menor de edad
+839,413,10,2026-08-21,07:00,Atendida,73,Sofia Rodriguez,75,F,Dr. Valentina Morales,3,Cardiologia,8,Friday,Adulto mayor
+840,81,3,2026-01-15,14:00,Atendida,35,Andres Castro,39,F,Dr. Andres Rodriguez,6,Dermatologia,1,Thursday,Adulto
+841,228,12,2026-10-31,16:30,Atendida,100,Laura Torres,35,M,Dr. Daniel Ramirez,3,Cardiologia,10,Saturday,Adulto
+842,460,11,2026-06-16,10:00,Atendida,17,Pedro Gomez,46,M,Dr. Carlos Martinez,6,Dermatologia,6,Tuesday,Adulto
+843,378,4,2026-07-31,10:30,Cancelada,0,Maria Torres,6,M,Dr. Santiago Rodriguez,5,Ortopedia,7,Friday,Menor de edad
+844,242,2,2026-10-27,14:00,Cancelada,0,Andres Castro,60,M,Dr. Felipe Lopez,2,Pediatria,10,Tuesday,Adulto mayor
+845,111,3,2026-11-09,14:00,Atendida,22,Jorge Morales,25,M,Dr. Andres Rodriguez,6,Dermatologia,11,Monday,Adulto
+846,369,8,2026-04-10,17:30,No Asistio,0,Jorge Garcia,28,F,Dr. Santiago Lopez,6,Dermatologia,4,Friday,Adulto
+847,172,4,2026-03-07,07:00,Atendida,19,Camilo Morales,6,M,Dr. Santiago Rodriguez,5,Ortopedia,3,Saturday,Menor de edad
+848,239,14,2026-08-23,13:00,Cancelada,0,Valentina Castro,5,M,Dr. Laura Rodriguez,4,Ginecologia,8,Sunday,Menor de edad
+849,454,4,2026-06-01,16:00,Cancelada,0,Diana Torres,24,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Monday,Adulto
+850,488,11,2026-11-10,09:00,Atendida,114,Andres Garcia,32,F,Dr. Carlos Martinez,6,Dermatologia,11,Tuesday,Adulto
+851,251,9,2026-04-21,16:30,Cancelada,0,Maria Martinez,64,M,Dr. Santiago Torres,2,Pediatria,4,Tuesday,Adulto mayor
+852,8,5,2026-08-08,10:00,Atendida,79,Pedro Ramirez,46,F,Dr. Daniel Gomez,1,Medicina General,8,Saturday,Adulto
+853,457,4,2026-10-30,09:00,Atendida,10,Sofia Garcia,3,M,Dr. Santiago Rodriguez,5,Ortopedia,10,Friday,Menor de edad
+854,241,1,2026-09-16,07:30,Atendida,66,Maria Torres,66,F,Dr. Laura Gomez,6,Dermatologia,9,Wednesday,Adulto mayor
+855,409,13,2026-12-23,08:30,Atendida,15,Jorge Ramirez,87,F,Dr. Andres Lopez,3,Cardiologia,12,Wednesday,Adulto mayor
+856,386,9,2026-01-07,13:00,Atendida,42,Jorge Garcia,44,F,Dr. Santiago Torres,2,Pediatria,1,Wednesday,Adulto
+857,332,4,2026-02-16,07:30,Atendida,25,Paula Ramirez,66,F,Dr. Santiago Rodriguez,5,Ortopedia,2,Monday,Adulto mayor
+858,236,12,2026-10-20,16:00,No Asistio,0,Sofia Torres,43,M,Dr. Daniel Ramirez,3,Cardiologia,10,Tuesday,Adulto
+859,396,8,2026-03-12,13:00,Cancelada,0,Camilo Garcia,76,F,Dr. Santiago Lopez,6,Dermatologia,3,Thursday,Adulto mayor
+860,321,6,2026-08-26,17:00,Cancelada,0,Juan Ramirez,32,F,Dr. Laura Lopez,2,Pediatria,8,Wednesday,Adulto
+861,198,2,2026-12-20,12:00,Atendida,101,Ana Lopez,62,M,Dr. Felipe Lopez,2,Pediatria,12,Sunday,Adulto mayor
+862,358,5,2026-11-10,15:00,Cancelada,0,Camilo Torres,72,F,Dr. Daniel Gomez,1,Medicina General,11,Tuesday,Adulto mayor
+863,318,2,2026-06-21,07:30,Cancelada,0,Miguel Ramirez,8,M,Dr. Felipe Lopez,2,Pediatria,6,Sunday,Menor de edad
+864,197,2,2026-07-07,14:00,Atendida,27,Sofia Rodriguez,69,F,Dr. Felipe Lopez,2,Pediatria,7,Tuesday,Adulto mayor
+865,287,11,2026-12-27,08:00,Atendida,47,Jorge Morales,46,M,Dr. Carlos Martinez,6,Dermatologia,12,Sunday,Adulto
+866,277,4,2026-02-28,17:30,Atendida,101,Miguel Torres,73,F,Dr. Santiago Rodriguez,5,Ortopedia,2,Saturday,Adulto mayor
+867,447,10,2026-12-26,10:00,Atendida,119,Maria Garcia,31,M,Dr. Valentina Morales,3,Cardiologia,12,Saturday,Adulto
+868,258,5,2026-12-15,13:30,Atendida,52,Valentina Martinez,58,M,Dr. Daniel Gomez,1,Medicina General,12,Tuesday,Adulto
+869,232,6,2026-09-06,15:00,Atendida,73,Camilo Garcia,74,F,Dr. Laura Lopez,2,Pediatria,9,Sunday,Adulto mayor
+870,423,11,2026-09-30,11:30,Atendida,107,Andres Ramirez,80,F,Dr. Carlos Martinez,6,Dermatologia,9,Wednesday,Adulto mayor
+871,485,11,2026-12-21,08:00,Cancelada,0,Andres Hernandez,48,M,Dr. Carlos Martinez,6,Dermatologia,12,Monday,Adulto
+872,45,8,2026-02-11,13:00,Atendida,14,Juan Ramirez,10,F,Dr. Santiago Lopez,6,Dermatologia,2,Wednesday,Menor de edad
+873,85,2,2026-05-22,08:00,Atendida,116,Ana Garcia,65,M,Dr. Felipe Lopez,2,Pediatria,5,Friday,Adulto mayor
+874,267,4,2026-11-18,07:30,Atendida,92,Jorge Martinez,10,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Wednesday,Menor de edad
+875,478,9,2026-03-09,14:30,Atendida,99,Sofia Hernandez,6,M,Dr. Santiago Torres,2,Pediatria,3,Monday,Menor de edad
+876,11,11,2026-05-30,10:00,Atendida,107,Pedro Hernandez,49,M,Dr. Carlos Martinez,6,Dermatologia,5,Saturday,Adulto
+877,428,4,2026-09-24,17:30,Atendida,48,Ana Castro,31,M,Dr. Santiago Rodriguez,5,Ortopedia,9,Thursday,Adulto
+878,331,11,2026-06-17,14:30,Atendida,77,Miguel Rodriguez,9,M,Dr. Carlos Martinez,6,Dermatologia,6,Wednesday,Menor de edad
+879,460,3,2026-06-06,09:30,Atendida,52,Pedro Gomez,46,M,Dr. Andres Rodriguez,6,Dermatologia,6,Saturday,Adulto
+880,395,5,2026-01-25,09:30,Atendida,26,Maria Hernandez,57,M,Dr. Daniel Gomez,1,Medicina General,1,Sunday,Adulto
+881,474,10,2026-03-24,15:30,Atendida,27,Diana Martinez,70,M,Dr. Valentina Morales,3,Cardiologia,3,Tuesday,Adulto mayor
+882,363,14,2026-12-21,17:00,Atendida,19,Maria Castro,28,M,Dr. Laura Rodriguez,4,Ginecologia,12,Monday,Adulto
+883,163,1,2026-10-22,09:30,Atendida,28,Camilo Gomez,32,F,Dr. Laura Gomez,6,Dermatologia,10,Thursday,Adulto
+884,288,4,2026-12-29,07:30,No Asistio,0,Laura Garcia,3,M,Dr. Santiago Rodriguez,5,Ortopedia,12,Tuesday,Menor de edad
+885,191,3,2026-08-18,15:00,Atendida,20,Ana Torres,89,F,Dr. Andres Rodriguez,6,Dermatologia,8,Tuesday,Adulto mayor
+886,13,15,2026-07-27,14:00,No Asistio,0,Valentina Gomez,30,F,Dr. Laura Ramirez,3,Cardiologia,7,Monday,Adulto
+887,164,15,2026-03-21,07:30,Atendida,42,Valentina Gomez,80,F,Dr. Laura Ramirez,3,Cardiologia,3,Saturday,Adulto mayor
+888,459,8,2026-05-29,16:00,Cancelada,0,Laura Rodriguez,75,M,Dr. Santiago Lopez,6,Dermatologia,5,Friday,Adulto mayor
+889,465,12,2026-08-15,12:00,Atendida,120,Camilo Lopez,6,M,Dr. Daniel Ramirez,3,Cardiologia,8,Saturday,Menor de edad
+890,72,1,2026-12-14,15:00,Atendida,56,Luis Lopez,86,M,Dr. Laura Gomez,6,Dermatologia,12,Monday,Adulto mayor
+891,431,10,2026-04-23,14:30,Atendida,12,Camilo Garcia,49,M,Dr. Valentina Morales,3,Cardiologia,4,Thursday,Adulto
+892,329,10,2026-04-10,16:00,Cancelada,0,Diana Ramirez,3,F,Dr. Valentina Morales,3,Cardiologia,4,Friday,Menor de edad
+893,143,13,2026-04-11,07:00,Atendida,62,Ana Torres,89,F,Dr. Andres Lopez,3,Cardiologia,4,Saturday,Adulto mayor
+894,344,11,2026-02-14,15:30,Atendida,45,Sofia Hernandez,52,M,Dr. Carlos Martinez,6,Dermatologia,2,Saturday,Adulto
+895,310,10,2026-09-19,07:30,Atendida,96,Juan Gomez,39,M,Dr. Valentina Morales,3,Cardiologia,9,Saturday,Adulto
+896,219,14,2026-07-09,13:30,Atendida,49,Juan Torres,58,M,Dr. Laura Rodriguez,4,Ginecologia,7,Thursday,Adulto
+897,158,6,2026-08-17,15:00,Atendida,118,Sofia Lopez,59,M,Dr. Laura Lopez,2,Pediatria,8,Monday,Adulto
+898,380,8,2026-08-01,14:30,Atendida,98,Diana Torres,74,M,Dr. Santiago Lopez,6,Dermatologia,8,Saturday,Adulto mayor
+899,218,15,2026-08-01,09:00,Atendida,43,Pedro Castro,10,F,Dr. Laura Ramirez,3,Cardiologia,8,Saturday,Menor de edad
+900,445,8,2026-09-26,12:00,No Asistio,0,Maria Gomez,33,F,Dr. Santiago Lopez,6,Dermatologia,9,Saturday,Adulto
+901,388,10,2026-07-12,08:00,Atendida,39,Miguel Castro,25,M,Dr. Valentina Morales,3,Cardiologia,7,Sunday,Adulto
+902,90,7,2026-10-12,14:00,Atendida,111,Miguel Gomez,15,F,Dr. Santiago Morales,1,Medicina General,10,Monday,Menor de edad
+903,149,7,2026-10-11,14:00,Cancelada,0,Juan Ramirez,39,M,Dr. Santiago Morales,1,Medicina General,10,Sunday,Adulto
+904,428,5,2026-10-27,11:30,Atendida,64,Ana Castro,31,M,Dr. Daniel Gomez,1,Medicina General,10,Tuesday,Adulto
+905,14,4,2026-01-02,09:30,Atendida,86,Camilo Ramirez,52,M,Dr. Santiago Rodriguez,5,Ortopedia,1,Friday,Adulto
+906,326,14,2026-08-30,08:30,Atendida,67,Valentina Martinez,17,M,Dr. Laura Rodriguez,4,Ginecologia,8,Sunday,Menor de edad
+907,353,15,2026-11-27,10:00,Atendida,40,Diana Garcia,46,F,Dr. Laura Ramirez,3,Cardiologia,11,Friday,Adulto
+908,497,8,2026-02-04,16:30,Atendida,77,Camilo Ramirez,66,F,Dr. Santiago Lopez,6,Dermatologia,2,Wednesday,Adulto mayor
+909,445,7,2026-05-13,17:30,No Asistio,0,Maria Gomez,33,F,Dr. Santiago Morales,1,Medicina General,5,Wednesday,Adulto
+910,62,14,2026-07-11,15:00,Cancelada,0,Jorge Castro,85,M,Dr. Laura Rodriguez,4,Ginecologia,7,Saturday,Adulto mayor
+911,298,3,2026-01-30,09:30,Atendida,93,Valentina Martinez,33,M,Dr. Andres Rodriguez,6,Dermatologia,1,Friday,Adulto
+912,183,3,2026-03-25,07:30,Atendida,86,Sofia Gomez,64,M,Dr. Andres Rodriguez,6,Dermatologia,3,Wednesday,Adulto mayor
+913,490,15,2026-07-02,07:30,Atendida,86,Miguel Rodriguez,34,M,Dr. Laura Ramirez,3,Cardiologia,7,Thursday,Adulto
+914,40,15,2026-09-21,10:00,Cancelada,0,Paula Castro,58,F,Dr. Laura Ramirez,3,Cardiologia,9,Monday,Adulto
+915,386,10,2026-03-27,15:30,Cancelada,0,Jorge Garcia,44,F,Dr. Valentina Morales,3,Cardiologia,3,Friday,Adulto
+916,433,14,2026-12-17,11:30,Atendida,93,Valentina Garcia,7,M,Dr. Laura Rodriguez,4,Ginecologia,12,Thursday,Menor de edad
+917,50,6,2026-10-01,16:30,Cancelada,0,Sofia Torres,53,M,Dr. Laura Lopez,2,Pediatria,10,Thursday,Adulto
+918,71,1,2026-09-23,11:30,Cancelada,0,Jorge Morales,73,M,Dr. Laura Gomez,6,Dermatologia,9,Wednesday,Adulto mayor
+919,175,7,2026-03-25,08:00,Atendida,33,Juan Torres,63,F,Dr. Santiago Morales,1,Medicina General,3,Wednesday,Adulto mayor
+920,97,14,2026-10-14,16:00,Atendida,14,Ana Martinez,23,M,Dr. Laura Rodriguez,4,Ginecologia,10,Wednesday,Adulto
+921,420,2,2026-03-09,07:30,Atendida,93,Ana Ramirez,63,F,Dr. Felipe Lopez,2,Pediatria,3,Monday,Adulto mayor
+922,72,6,2026-08-15,16:30,Atendida,43,Luis Lopez,86,M,Dr. Laura Lopez,2,Pediatria,8,Saturday,Adulto mayor
+923,382,1,2026-03-02,10:00,Cancelada,0,Jorge Gomez,42,F,Dr. Laura Gomez,6,Dermatologia,3,Monday,Adulto
+924,353,3,2026-04-27,11:00,Atendida,15,Diana Garcia,46,F,Dr. Andres Rodriguez,6,Dermatologia,4,Monday,Adulto
+925,354,7,2026-02-27,08:00,Cancelada,0,Diana Castro,28,F,Dr. Santiago Morales,1,Medicina General,2,Friday,Adulto
+926,221,13,2026-01-22,10:00,Atendida,89,Laura Garcia,90,M,Dr. Andres Lopez,3,Cardiologia,1,Thursday,Adulto mayor
+927,304,9,2026-01-31,14:00,No Asistio,0,Andres Garcia,75,M,Dr. Santiago Torres,2,Pediatria,1,Saturday,Adulto mayor
+928,34,1,2026-06-04,17:00,Cancelada,0,Juan Lopez,73,F,Dr. Laura Gomez,6,Dermatologia,6,Thursday,Adulto mayor
+929,64,13,2026-11-05,10:00,Atendida,49,Juan Morales,70,F,Dr. Andres Lopez,3,Cardiologia,11,Thursday,Adulto mayor
+930,47,1,2026-03-16,11:30,Atendida,114,Laura Morales,74,M,Dr. Laura Gomez,6,Dermatologia,3,Monday,Adulto mayor
+931,400,9,2026-11-10,10:00,Atendida,79,Diana Morales,65,M,Dr. Santiago Torres,2,Pediatria,11,Tuesday,Adulto mayor
+932,8,13,2026-09-28,10:00,No Asistio,0,Pedro Ramirez,46,F,Dr. Andres Lopez,3,Cardiologia,9,Monday,Adulto
+933,462,3,2026-10-03,07:00,No Asistio,0,Laura Hernandez,81,F,Dr. Andres Rodriguez,6,Dermatologia,10,Saturday,Adulto mayor
+934,259,15,2026-12-29,14:30,Atendida,28,Sofia Ramirez,71,M,Dr. Laura Ramirez,3,Cardiologia,12,Tuesday,Adulto mayor
+935,345,8,2026-02-24,09:30,No Asistio,0,Laura Rodriguez,41,M,Dr. Santiago Lopez,6,Dermatologia,2,Tuesday,Adulto
+936,110,7,2026-09-21,10:30,Atendida,45,Jorge Morales,66,F,Dr. Santiago Morales,1,Medicina General,9,Monday,Adulto mayor
+937,239,2,2026-02-26,15:00,Atendida,51,Valentina Castro,5,M,Dr. Felipe Lopez,2,Pediatria,2,Thursday,Menor de edad
+938,148,12,2026-10-13,07:00,Atendida,19,Valentina Morales,49,M,Dr. Daniel Ramirez,3,Cardiologia,10,Tuesday,Adulto
+939,146,7,2026-08-22,16:30,Atendida,112,Jorge Gomez,27,M,Dr. Santiago Morales,1,Medicina General,8,Saturday,Adulto
+940,116,8,2026-10-11,13:30,No Asistio,0,Andres Torres,42,M,Dr. Santiago Lopez,6,Dermatologia,10,Sunday,Adulto
+941,97,7,2026-02-05,14:30,Atendida,91,Ana Martinez,23,M,Dr. Santiago Morales,1,Medicina General,2,Thursday,Adulto
+942,345,8,2026-02-23,13:30,Atendida,91,Laura Rodriguez,41,M,Dr. Santiago Lopez,6,Dermatologia,2,Monday,Adulto
+943,62,2,2026-03-15,13:30,Atendida,18,Jorge Castro,85,M,Dr. Felipe Lopez,2,Pediatria,3,Sunday,Adulto mayor
+944,474,12,2026-03-28,08:30,No Asistio,0,Diana Martinez,70,M,Dr. Daniel Ramirez,3,Cardiologia,3,Saturday,Adulto mayor
+945,103,6,2026-11-01,13:00,Atendida,59,Valentina Lopez,29,F,Dr. Laura Lopez,2,Pediatria,11,Sunday,Adulto
+946,256,12,2026-05-23,16:30,Cancelada,0,Sofia Castro,35,F,Dr. Daniel Ramirez,3,Cardiologia,5,Saturday,Adulto
+947,330,13,2026-07-24,12:30,Atendida,56,Luis Gomez,17,M,Dr. Andres Lopez,3,Cardiologia,7,Friday,Menor de edad
+948,262,8,2026-05-23,09:30,Atendida,37,Juan Ramirez,61,M,Dr. Santiago Lopez,6,Dermatologia,5,Saturday,Adulto mayor
+949,255,8,2026-04-29,17:00,Atendida,99,Valentina Rodriguez,36,M,Dr. Santiago Lopez,6,Dermatologia,4,Wednesday,Adulto
+950,426,1,2026-02-04,14:00,No Asistio,0,Juan Torres,47,F,Dr. Laura Gomez,6,Dermatologia,2,Wednesday,Adulto
+951,310,7,2026-12-14,12:00,Atendida,84,Juan Gomez,39,M,Dr. Santiago Morales,1,Medicina General,12,Monday,Adulto
+952,390,2,2026-02-09,17:30,Cancelada,0,Pedro Garcia,26,F,Dr. Felipe Lopez,2,Pediatria,2,Monday,Adulto
+953,151,4,2026-12-05,14:30,Atendida,74,Paula Lopez,35,M,Dr. Santiago Rodriguez,5,Ortopedia,12,Saturday,Adulto
+954,415,6,2026-10-04,15:00,No Asistio,0,Pedro Morales,11,M,Dr. Laura Lopez,2,Pediatria,10,Sunday,Menor de edad
+955,221,1,2026-03-02,13:30,Atendida,53,Laura Garcia,90,M,Dr. Laura Gomez,6,Dermatologia,3,Monday,Adulto mayor
+956,236,8,2026-01-19,07:00,Atendida,115,Sofia Torres,43,M,Dr. Santiago Lopez,6,Dermatologia,1,Monday,Adulto
+957,156,13,2026-12-28,09:30,Atendida,44,Maria Torres,18,M,Dr. Andres Lopez,3,Cardiologia,12,Monday,Adulto
+958,200,12,2026-09-07,08:30,Atendida,92,Maria Lopez,38,F,Dr. Daniel Ramirez,3,Cardiologia,9,Monday,Adulto
+959,293,9,2026-08-29,14:00,Atendida,55,Andres Rodriguez,81,F,Dr. Santiago Torres,2,Pediatria,8,Saturday,Adulto mayor
+960,254,5,2026-10-30,13:30,Cancelada,0,Jorge Lopez,77,F,Dr. Daniel Gomez,1,Medicina General,10,Friday,Adulto mayor
+961,165,5,2026-02-01,07:00,Atendida,51,Ana Martinez,61,F,Dr. Daniel Gomez,1,Medicina General,2,Sunday,Adulto mayor
+962,415,6,2026-10-26,07:30,Atendida,59,Pedro Morales,11,M,Dr. Laura Lopez,2,Pediatria,10,Monday,Menor de edad
+963,183,6,2026-07-30,12:00,Atendida,36,Sofia Gomez,64,M,Dr. Laura Lopez,2,Pediatria,7,Thursday,Adulto mayor
+964,332,4,2026-06-09,16:00,No Asistio,0,Paula Ramirez,66,F,Dr. Santiago Rodriguez,5,Ortopedia,6,Tuesday,Adulto mayor
+965,445,2,2026-06-06,08:30,Atendida,73,Maria Gomez,33,F,Dr. Felipe Lopez,2,Pediatria,6,Saturday,Adulto
+966,20,6,2026-08-24,17:30,Atendida,120,Sofia Lopez,18,M,Dr. Laura Lopez,2,Pediatria,8,Monday,Adulto
+967,137,7,2026-01-11,14:00,No Asistio,0,Laura Hernandez,58,M,Dr. Santiago Morales,1,Medicina General,1,Sunday,Adulto
+968,293,7,2026-07-19,12:00,Cancelada,0,Andres Rodriguez,81,F,Dr. Santiago Morales,1,Medicina General,7,Sunday,Adulto mayor
+969,354,2,2026-12-12,10:30,Atendida,108,Diana Castro,28,F,Dr. Felipe Lopez,2,Pediatria,12,Saturday,Adulto
+970,342,13,2026-06-23,09:30,Atendida,60,Maria Rodriguez,84,F,Dr. Andres Lopez,3,Cardiologia,6,Tuesday,Adulto mayor
+971,255,4,2026-11-22,08:00,Atendida,11,Valentina Rodriguez,36,M,Dr. Santiago Rodriguez,5,Ortopedia,11,Sunday,Adulto
+972,294,5,2026-07-25,10:00,Atendida,79,Luis Hernandez,5,M,Dr. Daniel Gomez,1,Medicina General,7,Saturday,Menor de edad
+973,304,2,2026-06-22,11:00,Atendida,72,Andres Garcia,75,M,Dr. Felipe Lopez,2,Pediatria,6,Monday,Adulto mayor
+974,219,8,2026-04-18,12:00,Atendida,43,Juan Torres,58,M,Dr. Santiago Lopez,6,Dermatologia,4,Saturday,Adulto
+975,412,9,2026-06-03,13:30,Atendida,56,Luis Garcia,85,F,Dr. Santiago Torres,2,Pediatria,6,Wednesday,Adulto mayor
+976,320,5,2026-09-21,14:00,Cancelada,0,Maria Lopez,83,F,Dr. Daniel Gomez,1,Medicina General,9,Monday,Adulto mayor
+977,361,11,2026-09-22,09:30,Atendida,110,Juan Martinez,19,M,Dr. Carlos Martinez,6,Dermatologia,9,Tuesday,Adulto
+978,481,12,2026-08-28,11:30,No Asistio,0,Juan Martinez,78,M,Dr. Daniel Ramirez,3,Cardiologia,8,Friday,Adulto mayor
+979,321,12,2026-01-31,15:00,Atendida,23,Juan Ramirez,32,F,Dr. Daniel Ramirez,3,Cardiologia,1,Saturday,Adulto
+980,78,4,2026-12-17,11:30,Atendida,115,Pedro Ramirez,9,F,Dr. Santiago Rodriguez,5,Ortopedia,12,Thursday,Menor de edad
+981,467,14,2026-02-02,17:00,Cancelada,0,Luis Gomez,83,F,Dr. Laura Rodriguez,4,Ginecologia,2,Monday,Adulto mayor
+982,422,5,2026-05-27,17:00,Atendida,81,Luis Rodriguez,65,F,Dr. Daniel Gomez,1,Medicina General,5,Wednesday,Adulto mayor
+983,208,4,2026-05-03,08:00,Atendida,36,Maria Rodriguez,52,M,Dr. Santiago Rodriguez,5,Ortopedia,5,Sunday,Adulto
+984,424,13,2026-06-08,14:30,Atendida,60,Diana Torres,20,F,Dr. Andres Lopez,3,Cardiologia,6,Monday,Adulto
+985,332,7,2026-01-19,10:00,Atendida,8,Paula Ramirez,66,F,Dr. Santiago Morales,1,Medicina General,1,Monday,Adulto mayor
+986,405,5,2026-05-23,17:00,Atendida,10,Laura Rodriguez,65,F,Dr. Daniel Gomez,1,Medicina General,5,Saturday,Adulto mayor
+987,249,12,2026-01-11,07:00,Atendida,43,Luis Castro,2,M,Dr. Daniel Ramirez,3,Cardiologia,1,Sunday,Menor de edad
+988,33,14,2026-07-28,12:00,Atendida,112,Maria Ramirez,40,F,Dr. Laura Rodriguez,4,Ginecologia,7,Tuesday,Adulto
+989,432,12,2026-03-13,10:00,Atendida,69,Pedro Lopez,78,F,Dr. Daniel Ramirez,3,Cardiologia,3,Friday,Adulto mayor
+990,62,15,2026-09-25,17:30,Atendida,16,Jorge Castro,85,M,Dr. Laura Ramirez,3,Cardiologia,9,Friday,Adulto mayor
+991,308,4,2026-03-04,12:30,Cancelada,0,Andres Hernandez,90,M,Dr. Santiago Rodriguez,5,Ortopedia,3,Wednesday,Adulto mayor
+992,200,12,2026-05-01,13:00,Atendida,27,Maria Lopez,38,F,Dr. Daniel Ramirez,3,Cardiologia,5,Friday,Adulto
+993,497,4,2026-05-21,14:30,Atendida,80,Camilo Ramirez,66,F,Dr. Santiago Rodriguez,5,Ortopedia,5,Thursday,Adulto mayor
+994,252,1,2026-10-01,12:00,Atendida,59,Miguel Garcia,54,M,Dr. Laura Gomez,6,Dermatologia,10,Thursday,Adulto
+995,350,8,2026-05-07,11:00,Atendida,96,Diana Castro,72,M,Dr. Santiago Lopez,6,Dermatologia,5,Thursday,Adulto mayor
+996,421,6,2026-06-07,07:00,Cancelada,0,Ana Martinez,20,F,Dr. Laura Lopez,2,Pediatria,6,Sunday,Adulto
+997,410,11,2026-01-28,17:00,Atendida,54,Camilo Ramirez,9,M,Dr. Carlos Martinez,6,Dermatologia,1,Wednesday,Menor de edad
+998,328,5,2026-12-25,12:00,Atendida,35,Pedro Gomez,46,F,Dr. Daniel Gomez,1,Medicina General,12,Friday,Adulto
+999,227,14,2026-07-18,07:30,No Asistio,0,Maria Hernandez,89,M,Dr. Laura Rodriguez,4,Ginecologia,7,Saturday,Adulto mayor
+1000,131,15,2026-06-04,08:00,Atendida,115,Camilo Rodriguez,55,F,Dr. Laura Ramirez,3,Cardiologia,6,Thursday,Adulto

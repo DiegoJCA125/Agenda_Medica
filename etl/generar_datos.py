@@ -10,7 +10,10 @@ from pathlib import Path
 random.seed(42)
 np.random.seed(42)
 
-BASE_DIR = Path(__file__).resolve().parent
+# Identificamos la carpeta principal del proyecto.
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Guardamos los CSV en la carpeta data/raw del proyecto.
 RUTA_RAW = BASE_DIR / "data" / "raw"
 RUTA_RAW.mkdir(parents=True, exist_ok=True)
 
